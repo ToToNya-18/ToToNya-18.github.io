@@ -44,7 +44,7 @@ const tabs=document.getElementById('tabs'),stage=document.getElementById('stage'
 for(const c of Object.keys(DATA)){const b=document.createElement('button');b.textContent=c;b.dataset.c=c;b.onclick=()=>{cur=c;sel=null;render();wrap.scrollTop=0};tabs.appendChild(b)}
 const num=n=>n.toLocaleString('ja-JP');
 const km=n=>n>=1000000?(Math.round(n/100000)/10)+'M':n>=1000?(Math.round(n/100)/10)+'K':'';
-const cellN=n=>'<td>'+(km(n)?'<span style="color:#a08c5f;font-size:11px">'+km(n)+'</span><br>':'')+num(n)+'</td>';
+const cellN=n=>'<td>'+(km(n)?'<span style="font-size:14px;font-weight:700">'+km(n)+'</span><br><span style="color:#a08c5f;font-size:11px">'+num(n)+'</span>':num(n))+'</td>';
 const label=n=>n.name+(n.occ>1?' '+n.occ:'');
 function render(){
  [...tabs.children].forEach(b=>b.classList.toggle('on',b.dataset.c===cur));
