@@ -1,0 +1,170 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.eqwrap{overflow-x:auto}.eq{table-layout:auto!important;width:max-content!important;min-width:100%}.eq td,.eq th{white-space:nowrap}.eq td:first-child,.eq th:first-child{text-align:left;padding-right:20px}.eq td:nth-child(2),.eq th:nth-child(2){padding-left:12px}.eqi{vertical-align:middle;border-radius:4px;margin-right:8px}.eqm{vertical-align:middle}
+.eqcard{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:inherit;width:100%}.eqcard img{border-radius:8px}.eqcard b{font-family:var(--disp)}.eqhead{display:flex;gap:16px;align-items:center}.eqname{min-width:0}.eqname h2{margin:0 0 4px}#eqsel{margin:12px 0}.eqhead img{border-radius:8px;flex:none}#eqsel{display:flex;flex-wrap:wrap;gap:6px}
+.eqfig{margin:0;text-align:center;flex:none}.eqfig figcaption{font-family:var(--disp);font-weight:800;margin-top:6px}
+</style></head><body>
+<title>エバストのメモメモ_φ(･_･</title>
+<meta name="claude:search" content="スクウェア・エニックスのゲーム「エンバーストーリア」のファン向け情報サイト。キャラクターのステータスやスキル、装備、素材とその使い道をスマホで見やすくまとめたメモ帳風の図鑑。ゲーム攻略メモやwikiのような作り。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* 1カラム: 見出し → タブ → 一覧/ガイド/最新情報 */
+:root{--bg:#f3f1ee;--panel:#fff;--fg:#201b1d;--sub:#6b6064;--line:#d9d2d1;--accent:#b23a1e;--on:#fff;
+--disp:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--body:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171316;--panel:#221c20;--fg:#f1e9e6;--sub:#ad9fa2;--line:#3b3036;--accent:#ff8a5c;--on:#1b0d07;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171316;--panel:#221c20;--fg:#f1e9e6;--sub:#ad9fa2;--line:#3b3036;--accent:#ff8a5c;--on:#1b0d07;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.7}
+.wrap{max-width:960px;margin:auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--disp);line-height:1.35;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.8rem,6vw,2.8rem)}h2{font-size:1.35rem;margin:24px 0 10px}h3{font-size:1.05rem}
+.sub{color:var(--sub);font-size:.85rem;margin:6px 0}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;border-bottom:2px solid var(--accent);padding-bottom:10px}
+button,input,select{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:6px 12px}
+button{cursor:pointer}button[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:700}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.filters>*{min-width:0;width:100%;box-sizing:border-box}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;padding:0;list-style:none}
+.grid li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--panel);border:2px solid var(--fg);border-radius:10px;padding:10px 8px 12px;min-width:0}
+.grid li:hover{border-color:var(--accent)}
+.rib{position:relative;align-self:stretch;margin:2px -4px 12px;min-height:3em;display:flex;align-items:center;justify-content:center}
+.rib svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rib polygon{fill:var(--panel);stroke:var(--fg);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.rib .sh{fill:var(--accent);stroke:none;transform:translateY(3px)}
+.rib b{color:#fff;text-shadow:0 0 2px #000,0 0 3px #000,0 1px 2px #000}
+.rib b{position:relative;display:block;padding:4px 18px;font-family:var(--disp);font-weight:800;font-size:1rem;letter-spacing:.02em;line-height:1.3;text-wrap:balance;overflow-wrap:anywhere}
+.rib b.m{font-size:.88rem}.rib b.l{font-size:.78rem;letter-spacing:0}
+.face{position:relative;box-sizing:border-box;width:112px;height:112px;min-width:112px;min-height:112px;aspect-ratio:1/1;border-radius:50%;border:2px solid var(--fg);overflow:hidden;background:var(--bg);margin-bottom:8px;flex:none}
+.face img{display:block;width:100%;height:100%;object-fit:cover}
+.face.none{display:flex;align-items:center;justify-content:center;font-size:.75rem;color:var(--sub);text-align:center;line-height:1.3}
+.grid .e{font-weight:700;font-size:.9rem}
+.grid span{display:block;font-size:.8rem;color:var(--sub)}
+.grid .e,.grid .w{color:var(--fg)}
+.grid .more{margin-top:auto;padding-top:8px;font-weight:700;font-size:.9rem}
+.grid .more a::after{content:"";position:absolute;inset:0;border-radius:10px}
+.grid .none-more{margin-top:auto;padding-top:8px;font-size:.8rem;color:var(--sub)}
+ol.steps{padding-left:1.4em;max-width:40em}ol.steps li{margin-bottom:14px}
+a{color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:2px 10px;font-size:.9rem}
+.core{width:100%;border-collapse:collapse;margin-top:8px}.core th,.core td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:right;font-variant-numeric:tabular-nums}.core th:first-child,.core td:first-child{text-align:left;white-space:nowrap}.detail .core+.sub{margin-top:28px}.core tfoot td{font-weight:bold}#gustave .core td{white-space:nowrap}
+.detail h3{margin:0}.detail h3+p{margin:4px 0 8px}.detail .stats+.sub,.detail ul+.sub{margin-top:28px}
+.stats{display:grid;grid-template-columns:1fr auto;max-width:28em;margin:0}.stats.prof{grid-template-columns:max-content minmax(0,1fr)}.stats dt,.stats dd{margin:0;padding:6px 0;border-bottom:1px solid var(--line)}.stats dd{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;padding-left:16px}footer{border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+</style>
+<div class="wrap">
+<header>
+<h1>エバストのメモメモ<span style="display:inline-block">_φ(･_･</span></h1>
+<p class="sub">『エンバーストーリア』の非公式ファンサイトです。スクウェア・エニックスとは関係ありません。</p>
+<nav aria-label="ページ切り替え">
+<button data-v="chars">キャラ一覧</button><button data-v="equip">装備</button><button data-v="mats">素材</button><button data-v="guide">初心者ガイド</button><button data-v="news">最新情報</button>
+</nav>
+</header>
+<main>
+<section id="chars">
+<h2>エンバース一覧</h2>
+<p class="sub">一覧に含まれていないキャラがいる可能性があります。コアアビリティは詳細ページがあるキャラのみで、数値は全段階を解放した場合の合計です。</p>
+<div class="filters">
+<input id="q" type="search" placeholder="名前・トリガー（例：対魔獣）で検索" aria-label="名前またはトリガースキルで検索">
+<select id="el" aria-label="属性"></select><select id="tp" aria-label="兵種"></select><select id="wd" aria-label="出身世界"></select><select id="ca" aria-label="コアアビリティ"></select>
+</div>
+<p class="sub" id="count" aria-live="polite"></p>
+<ul class="grid" id="list"></ul>
+</section>
+<section id="guide" hidden>
+<h2>序盤の進め方 4ステップ</h2>
+<ol class="steps">
+<li><h3>拠点「アニマ・アルカ」を発展させる</h3>拠点レベルを上げると戦力が上がり、建てられる施設が増えます。同じ施設を複数建てると資源を効率よく集められます。建設や装備に使う資源も集めましょう。</li>
+<li><h3>エンバースと兵士を準備する</h3>「経験の書」で部隊リーダーのエンバースを強化し、訓練施設で兵士を増やします。資源採集や魔獣討伐など、目的に合った部隊を編成します。</li>
+<li><h3>フィールドを探索する</h3>資源を集め、魔獣を討伐します。手に入れた素材は鍛冶屋で装備の製作と強化に使います。</li>
+<li><h3>泉を制圧して塔を目指す</h3>泉を制圧するとゾーンゲートに挑戦できます。同盟メンバーが泉を制圧すると、全体を強化する能力が得られます。中心に近いほど魔獣は強くなります。</li>
+</ol>
+<p class="sub">現在の仕様はゲーム内のお知らせで確認してください。</p>
+</section>
+<section id="news" hidden>
+<h2>FF13コラボ（2026年11月1日開始）</h2>
+<p>『ファイナルファンタジーXIII』とのコラボが告知されています。新エンバースは「ライトニング」と「ヴァニラ」（ヴァニラは11月中旬頃から登場予定と告知）。集結魔獣「ベヒーモス」も登場します。</p>
+<p class="sub">2026年11月30日時点で確認した告知内容です。終了日は未確認です。ライトニング（雷属性・騎兵）はキャラ一覧に追加済みで、ヴァニラは属性・兵種が未確認のため入れていません。</p>
+</section>
+<script src="data/chara.js"></script>
+<script src="data/equip.js"></script>
+<script src="data/mats.js"></script>
+</main>
+</div>
+<script>
+const W={P:"プロメテア",A:"アンブレイン",T:"ティル＝ナ＝クラン",S:"スオウ",G:"ガルガバル",I:"イルドリム",Z:"ズィーヤード",C:"コラボ"};
+const T={h:"歩兵",k:"騎兵",y:"弓兵",t:"統率"};
+const C=D.split(",").map(s=>{const m=s.match(/^(.+)([PATSGIZC])([火水風土雷光闇])([hkyt])$/);return{n:m[1],w:W[m[2]],e:m[3],t:T[m[4]]}});
+const $=id=>document.getElementById(id);
+function opts(id,label,a){$(id).add(new Option(label+"：すべて",""));a.forEach(v=>$(id).add(new Option(v,v)))}
+opts("el","属性",[..."火水風土雷光闇"]);opts("tp","兵種",Object.values(T));opts("wd","出身",Object.values(W));
+function el(tag,text,cls){const e=document.createElement(tag);e.textContent=text||"";if(cls)e.className=cls;return e}
+const CA={};Object.entries(P).forEach(([n,id])=>{const t=$(id).querySelector("table.core");if(!t)return;const v=t.tFoot.rows[0].cells;CA[n]=[...t.tHead.rows[0].cells].slice(1,-1).map((h,i)=>[h.textContent,v[i+1].textContent])});
+const TR={};Object.entries(P).forEach(([n,id])=>{const set=new Set();$(id).querySelectorAll("p.sub").forEach(p=>{if(!p.textContent.startsWith("トリガースキル"))return;for(let e=p.nextElementSibling;e&&!e.matches("p.sub");e=e.nextElementSibling)e.querySelectorAll("dt").forEach(d=>{const m=d.textContent.match(/^(対.+?)(?=攻撃力|防御効率|素材倍化率|獲得経験値|メモリ倍化|被ダメージ|与ダメージ|行軍速度|$)/);if(m)set.add(m[1].replace(/チャージスキル$/,""))})});if(set.size)TR[n]=[...set]});
+const rank=x=>{const i=["属性リーダー攻撃力","兵攻撃力","治療","建設","研究","対"].findIndex(k=>x.includes(k));return i<0?9:i};
+opts("ca","コアアビリティ",[...new Set(Object.values(CA).flat().map(a=>a[0]))].sort((a,b)=>rank(a)-rank(b)||"火水風土雷光闇".indexOf(a[0])-"火水風土雷光闇".indexOf(b[0])));
+function list(){const q=$("q").value.trim(),r=C.filter(c=>(c.n.includes(q)||(TR[c.n]||[]).some(t=>t.includes(q)))&&(!$("el").value||c.e===$("el").value)&&(!$("tp").value||c.t===$("tp").value)&&(!$("wd").value||c.w===$("wd").value)&&(!$("ca").value||(CA[c.n]||[]).some(a=>a[0]===$("ca").value)));
+$("count").textContent=r.length?r.length+"人を表示":"条件に合うキャラがいません。条件を減らしてください。";
+$("list").replaceChildren(...r.map(c=>{const EC={"水":"#1f6fd1","火":"#d3301f","風":"#2f9e52","雷":"#f2c40f","土":"#8a5a2e","光":"#fafaf5","闇":"#15151a"},TC={"歩兵":"#4cc9f0","弓兵":"#ffbf00","騎兵":"#dc143c","統率":"#9aa0a6"};const gid="g"+(window.__g=(window.__g||0)+1);const li=el("li"),id=P[c.n],rib=el("div","","rib"),NS="http://www.w3.org/2000/svg",sv=document.createElementNS(NS,"svg"),pts="0,0 100,0 94,50 100,100 0,100 6,50";sv.setAttribute("viewBox","0 0 100 100");sv.setAttribute("preserveAspectRatio","none");sv.setAttribute("aria-hidden","true");const df=document.createElementNS(NS,"defs"),lg=document.createElementNS(NS,"linearGradient");lg.id=gid;lg.setAttribute("x1","0");lg.setAttribute("x2","1");lg.setAttribute("y1","0");lg.setAttribute("y2","0");[[0,EC[c.e]],[.2,EC[c.e]],[.8,TC[c.t]],[1,TC[c.t]]].forEach(([o,col])=>{const st=document.createElementNS(NS,"stop");st.setAttribute("offset",o);st.setAttribute("stop-color",col);lg.append(st)});df.append(lg);sv.append(df);for(const k of["sh","bd"]){const pg=document.createElementNS(NS,"polygon");pg.setAttribute("points",pts);if(k=="sh")pg.setAttribute("class","sh");else pg.style.fill="url(#"+gid+")";sv.append(pg)}const nb=el("b",c.n);if(c.n.length>11)nb.className="l";else if(c.n.length>7)nb.className="m";rib.append(sv,nb);const f=el("div","","face");if(id&&FACE.has(id)){const im=document.createElement("img");im.src="images/face-"+(FACEF[id]||id)+".webp";im.alt=c.n;im.width=240;im.height=240;im.loading="lazy";f.append(im)}else{f.classList.add("none");f.textContent="画像準備中"}
+li.append(rib,f,el("span",c.e+"属性・"+c.t,"e"),el("span","出身: "+c.w,"w"));if(q&&!c.n.includes(q)){const h=(TR[c.n]||[]).filter(t=>t.includes(q));if(h.length)li.append(el("span","トリガー: "+h.join("、")))}if(CA[c.n])li.append(el("span","コア: "+CA[c.n].map(a=>a.join(" ")).join("、")));if(id){const m=el("div","","more"),a=el("a","詳細を見る");a.href="#"+id;m.append(a);li.append(m)}else li.append(el("div","詳細準備中","none-more"));return li}))}
+["q","el","tp","wd","ca"].forEach(i=>$(i).addEventListener("input",list));list();
+const V=["chars","guide","news","equip","equip-claw","equip-frost","equip-rain","equip-princess","equip-bag","mats","mat","urfa","brynhildr","alexia","nyx","aria","shizuno","jude","dariush","aether","savana","sakuya","ivar","eli","raiga","hakuyuki","rain","zidane","hemera","heranea","urfaswim","epure","nier2b","kaine","nyxblue","alef","gaia","jinny","stella","elfriede","erika","majinfina","epuresummer","sigurdrifasosou","lightning","sigurdrifa","chaos","seapi","noah","merike","liam","mael","yuna","geraldesca","gustave","valt","laila","fina","nott","birandi","bibi","uranos","sakuyasummer","erebos","kielgan","condwin","gwynlin","misuzu","soun","akatsuki","timothy","nyama","kara","eir","aisha","shirin","karim","shizunoflame","xiaolei","fio","tidus","rou","kurehaw","vanille","zanya","liamyama","note","hakuyuuyaen"],B=document.querySelectorAll("nav button");
+function show(v){if(!V.includes(v))v="chars";V.forEach(x=>$(x).hidden=x!==v);B.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v||(v.startsWith("equip-")&&b.dataset.v==="equip")||(v==="mat"&&b.dataset.v==="mats")))}
+B.forEach(b=>b.onclick=()=>{location.hash=b.dataset.v;show(b.dataset.v)});
+function route(){const h0=location.hash.slice(1);if(h0.startsWith("mat-")&&window.renderMat&&renderMat(h0.slice(4))){show("mat");scrollTo(0,0);return}show(h0);if(Object.values(P).includes(location.hash.slice(1))||location.hash.startsWith("#equip-"))scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+
+(function(){const sel=document.getElementById("eqsel"),dl=document.getElementById("eqdl"),big=document.getElementById("eqbig");
+function pick(g){const e=EQ.find(x=>x.g===g);sel.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.g===g));
+big.src="images/eq-claw-g"+g+".webp";big.alt="エンバースクロー GRADE "+g;
+dl.innerHTML="";[["GRADE",String(g)],["装備パワー",e.p],["攻撃力（メイン）",e.a],["対宝庫攻撃力（メイン）",e.t],["サブアビリティ",e.sub+"枠"],["必要素材1",'<a href="#mat-clay">粘土</a> ×'+e.m1],["必要素材2",'<a href="#mat-leather">レザー</a> ×'+e.m2],["エーテル（資源）",e.m3?e.m3:"不要"],["総合計（GRADE 1〜6）"],["合計：粘土","×"+EQ.reduce((a,x)=>a+x.m1,0)],["合計：レザー","×"+EQ.reduce((a,x)=>a+x.m2,0)],["合計：エーテル",EQ.reduce((a,x)=>a+(x.m3?+x.m3.replace(/,/g,""):0),0).toLocaleString("en-US")]].forEach(r=>{const a=document.createElement("dt");a.textContent=r[0];if(r.length<2){a.style.cssText="grid-column:1/-1;margin-top:18px;padding:8px 10px;background:var(--accent);color:var(--on);border-radius:6px;font-weight:700";dl.append(a);return}const b=document.createElement("dd");b.innerHTML=r[1];dl.append(a,b)})}
+EQ.forEach(e=>{const b=document.createElement("button");b.type="button";b.dataset.g=e.g;b.textContent="GRADE "+e.g;b.onclick=()=>pick(e.g);sel.append(b)});pick(6)})();
+
+(function(){const box=document.getElementById("eqcards");if(!box)return;
+const st="display:flex;flex-direction:row;align-items:center;gap:12px;padding:10px 12px;background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:10px";
+box.innerHTML=EQ.map(x=>`<div style="${st}"><img src="images/eq-claw-g${x.g}.webp" alt="GRADE ${x.g}" width="56" height="56" style="flex:none;border-radius:6px"><div style="min-width:0;flex:1;line-height:1.7"><b style="font-size:15px">GRADE ${x.g}</b><div style="font-size:13px">パワー ${x.p}　攻撃力 ${x.a}</div><div style="font-size:13px">対宝庫攻撃力 ${x.t}</div><div style="font-size:13px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px"><span><img src="images/mat-clay.webp" alt="粘土" width="18" height="18" style="vertical-align:-4px"> ×${x.m1}</span><span><img src="images/mat-leather.webp" alt="レザー" width="18" height="18" style="vertical-align:-4px"> ×${x.m2}</span><span><img src="images/eq-mat3.webp" alt="" width="18" height="18" style="vertical-align:-4px"> ${x.m3?x.m3:"不要"}</span></div></div></div>`).join("");
+})();
+
+(function(){
+const all={};MG.forEach(g=>g.items.forEach(m=>{m.g=g;all[m.id]=m}));
+const L=document.getElementById("matlist");
+L.innerHTML=MG.map(g=>`<h3 style="margin:22px 0 10px">${g.g}</h3><ul style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 8px">`+g.items.map(m=>`<li><a href="#mat-${m.id}" style="display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:inherit;width:100%;box-sizing:border-box;padding:8px 2px;border:1px solid var(--line);border-radius:10px;background:var(--panel,var(--bg,#fff))"><img src="images/mat-${m.id}.webp" alt="${m.n}" width="64" height="64" loading="lazy" style="display:block;border-radius:6px"><b style="display:block;text-align:center;font-family:var(--disp);font-size:.72rem;line-height:1.3">${g.kind==="boss"?m.n.replace(g.g.replace("の討伐素材","")+"の","").replace("禍を放つ",""):m.n}</b><span style="display:block;text-align:center;font-size:.75rem;color:var(--sub)">${"★".repeat(m.r)}</span></a></li>`).join("")+"</ul>").join("");
+window.renderMat=function(id){const m=all[id];if(!m)return false;const g=m.g;
+const cat=g.kind==="boss"?"討伐素材（"+g.g.replace("の討伐素材","")+"）":g.g;
+const rows=[["分類",cat],["レアリティ","★".repeat(m.r)+"（6段階中"+m.r+"）"],];if(m.drops&&m.drops.length)rows.push(["ドロップ魔獣",m.drops.join("\n")]);
+if(g.kind==="base")rows.push(["ドロップ条件","フィールド通常魔獣・眷属魔獣のみ"]);
+document.getElementById("matbody").innerHTML=`<div style="display:flex;flex-direction:row;align-items:center;gap:16px"><img src="images/mat-${m.id}.webp" alt="${m.n}" width="120" height="120" style="display:block;flex:none;border-radius:8px"><div style="min-width:0;flex:1"><h2 style="margin:0 0 4px">${m.n}</h2><p class="sub" style="margin:0">${g.kind==="base"?g.g+"の基本素材":g.g}</p></div></div><p style="margin:14px 0">${m.d1}<br>${m.d2}</p><dl class="stats">`+rows.map(r=>`<dt>${r[0]}</dt><dd style="white-space:pre-line">${r[1]}</dd>`).join("")+"</dl>";
+if(m.eq&&m.eq.length)document.getElementById("matbody").insertAdjacentHTML("beforeend",`<h3 style="margin:24px 0 10px">この素材を使う装備品</h3><ul style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 8px">`+m.eq.map(e=>{const inner=`<span role="img" aria-label="${e.n.replace("|","")}" style="display:block;flex:none;width:64px;height:64px;border-radius:6px;background:url(images/eqm-sprite.webp) -${(e.i%16)*64}px -${Math.floor(e.i/16)*64}px/1024px 1728px no-repeat"></span><b style="display:block;text-align:center;font-family:var(--disp);font-size:.68rem;line-height:1.3;min-height:2.6em;padding:0 2px">${e.n.replace("|","<br>")}</b>`;const st="display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:inherit;width:100%;box-sizing:border-box;padding:8px 2px;border:1px solid var(--line);border-radius:10px;background:var(--panel,var(--bg,#fff))";return `<li>`+(e.href?`<a href="#${e.href}" style="${st}">${inner}</a>`:`<div style="${st}">${inner}</div>`)+`</li>`}).join("")+"</ul>");
+const seq=[];MG.forEach(g=>g.items.forEach(x=>seq.push(x)));const i=seq.indexOf(m),pv=seq[i-1],nx=seq[i+1];
+const nm=x=>x.n;
+document.getElementById("matpn").innerHTML=(pv?`<a href="#mat-${pv.id}">‹ 前へ（${nm(pv)}）</a>`:"")+(nx?`<a href="#mat-${nx.id}">次へ（${nm(nx)}） ›</a>`:"");
+document.title=m.n+" | エバストのメモメモ_φ(･_･";return true};
+if(location.hash.startsWith("#mat-"))route();
+})();
+
+(function(){const bx=document.getElementById("eqparts");if(!bx)return;const P5=["武器","頭部","身体","脚部","装飾"],lis=[...document.querySelectorAll(".eqlist>li")],em=document.getElementById("eqempty");
+function pt(p){let n=0;lis.forEach(l=>{const o=l.dataset.part===p;l.hidden=!o;if(o)n++});em.hidden=n>0;bx.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===p));try{sessionStorage.setItem("eqpart",p)}catch(e){}}
+P5.forEach(p=>{const n=lis.filter(l=>l.dataset.part===p).length,b=document.createElement("button");b.type="button";b.dataset.p=p;b.textContent=p;b.onclick=()=>pt(p);bx.append(b)});
+document.getElementById("eqcount").textContent="掲載数：　"+P5.map(p=>p+" "+lis.filter(l=>l.dataset.part===p).length+"件").join("　／　");
+window.eqPart=pt;let d="武器";try{d=sessionStorage.getItem("eqpart")||d}catch(e){}pt(P5.includes(d)?d:"武器")})();
+
+(function(){const nm={};MG.forEach(g=>g.items.forEach(m=>nm[m.id]=m.n));
+const st="display:flex;flex-direction:row;align-items:center;gap:12px;padding:10px 12px;background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:10px";
+const ic=(id,w)=>`<img src="images/mat-${id}.webp" alt="${nm[id]}" width="${w}" height="${w}" style="vertical-align:-4px">`;
+const num=x=>Number(String(x).replace(/,/g,""));
+EQD.forEach(d=>{const sec=document.getElementById("equip-"+d.key);if(!sec)return;
+const sel=sec.querySelector(".eqsel"),dl=sec.querySelector(".eqdl"),big=sec.querySelector(".eqbig"),box=sec.querySelector(".eqcards");
+const ids=[...new Set(d.gr.flatMap(g=>g.mats.map(m=>m[0])))];
+function pick(n){const g=d.gr[n-1];sel.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.g===n));
+big.src="images/eq-"+d.key+"-g"+n+".webp";big.alt=d.n+" GRADE "+n;dl.innerHTML="";
+const rows=[["GRADE",String(n)],["装備パワー",g.p]];g.main.forEach(m=>rows.push([m[0]+"（メイン）",m[1]]));rows.push(["サブアビリティ",g.sub+"枠"]);
+g.mats.forEach((m,i)=>rows.push(["必要素材"+(i+1),'<a href="#mat-'+m[0]+'">'+nm[m[0]]+'</a> ×'+m[1]]));
+rows.push(["エーテル（資源）",g.gold]);
+rows.push(["総合計（GRADE 1〜"+d.max+"）"]);ids.forEach(id=>rows.push(["合計："+nm[id],"×"+d.gr.reduce((a,x)=>a+((x.mats.find(m=>m[0]===id)||[0,0])[1]),0)]));
+rows.push(["合計：エーテル",d.gr.reduce((a,x)=>a+num(x.gold),0).toLocaleString("en-US")]);
+rows.forEach(r=>{const a=document.createElement("dt");a.textContent=r[0];if(r.length<2){a.style.cssText="grid-column:1/-1;margin-top:18px;padding:8px 10px;background:var(--accent);color:var(--on);border-radius:6px;font-weight:700";dl.append(a);return}const b=document.createElement("dd");b.innerHTML=r[1];dl.append(a,b)})}
+d.gr.forEach((g,i)=>{const b=document.createElement("button");b.type="button";b.dataset.g=i+1;b.textContent="GRADE "+(i+1);b.onclick=()=>pick(i+1);sel.append(b)});pick(d.max);
+box.innerHTML=d.gr.map((x,i)=>`<div style="${st}"><img src="images/eq-${d.key}-g${i+1}.webp" alt="GRADE ${i+1}" width="56" height="56" style="flex:none;border-radius:6px"><div style="min-width:0;flex:1;line-height:1.7"><b style="font-size:15px">GRADE ${i+1}</b><div style="font-size:13px">パワー ${x.p}</div>${x.main.map(m=>`<div style="font-size:13px">${m[0]} ${m[1]}</div>`).join("")}<div style="font-size:13px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px">${x.mats.map(m=>`<span>${ic(m[0],18)} ×${m[1]}</span>`).join("")}<span><img src="images/eq-mat3.webp" alt="" width="18" height="18" style="vertical-align:-4px"> ${x.gold}</span></div></div></div>`).join("")})})();
+
+(function(){const P5=["武器","頭部","身体","脚部","装飾"],cur={"equip-claw":"武器"};EQD.forEach(d=>cur["equip-"+d.key]=d.part);
+Object.keys(cur).forEach(id=>{const sec=document.getElementById(id);if(!sec)return;const bar=document.createElement("div");bar.setAttribute("role","group");bar.setAttribute("aria-label","装備部位");bar.style.cssText="display:flex;flex-wrap:wrap;gap:6px;margin:12px 0";
+P5.forEach(p=>{const b=document.createElement("button");b.type="button";b.textContent=p;b.setAttribute("aria-pressed",p===cur[id]);b.onclick=()=>{if(window.eqPart)window.eqPart(p);location.hash="equip";show("equip");scrollTo(0,0)};bar.append(b)});
+sec.querySelector("p").after(bar)})})();
+</script>
+
+</body></html>
