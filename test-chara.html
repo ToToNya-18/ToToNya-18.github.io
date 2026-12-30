@@ -28,6 +28,7 @@ table.core tbody tr:nth-child(odd){background:#f3ecdb}
 table.core tfoot td{font-weight:700}
 .backbar{position:fixed;left:0;right:0;bottom:0;background:rgba(246,243,236,.95);padding:10px 14px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #d8cbae}
 .backbar a{display:block;max-width:560px;margin:0 auto;text-align:center;text-decoration:none;color:#333;background:#fffdf7;border:1.5px solid #d8cbae;border-radius:999px;padding:11px;font-size:14px}
+.totop{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));width:48px;height:48px;border-radius:50%;border:1.5px solid #d8cbae;background:#fffdf7;color:#333;font-size:20px;box-shadow:0 2px 8px rgba(0,0,0,.12);opacity:0;pointer-events:none;transition:opacity .2s;z-index:6}.totop.show{opacity:1;pointer-events:auto}
 </style></head><body><main>
 <div class="test">キャラ詳細ページ 見直し案テスト（ブリュンヒルド）</div>
 <a class="kansho" href="images/brynhildr.webp"><img src="images/brynhildr.webp" alt="ブリュンヒルドのキャラ鑑賞画面"></a>
@@ -78,4 +79,9 @@ table.core tfoot td{font-weight:700}
 <h3>元世界での動向</h3><p>圧倒的な攻撃力を持つ戦士でヴァルキリーたちにとって希望の象徴。<br>普段は威圧感のある話し方をするが根は面倒見がよく世話焼きなところがある。<br>ヴァルキリーたちの未来を常に考えていてどうすればみんなが幸せに生きることができるのかと悩み続けている。</p>
 <h3>エンバース調査報告</h3><ul><li>子供好きな面もあるが小さい子には怖がられがちで少し悩んでいるらしい。</li><li>無茶をしてでも仲間を守りたいがため、単独行動に出てしまうことも多いらしい。</li><li>その強さや羽に憧れる者が多くイベントでは彼女に仮装するのが人気らしい。</li></ul>
 </section>
-</main><div class="backbar"><a href="memo.html#chars">← キャラ一覧に戻る</a></div></body></html>
+</main><div class="backbar"><a href="memo.html#chars">← キャラ一覧に戻る</a></div><button class="totop" id="totop" aria-label="上部に戻る">↑</button>
+<script>
+const totop=document.getElementById('totop');
+addEventListener('scroll',()=>{totop.classList.toggle('show',scrollY>400)},{passive:true});
+totop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+</script></body></html>
