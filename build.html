@@ -44,7 +44,7 @@ ORDER.forEach(b=>{const btn=document.createElement('button');btn.textContent=b;b
 function fmtT(s){if(s===0)return'0秒（未調査）';const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sec=s%60;let p='';if(d)p+=d+'日';if(h)p+=h+'時間';if(m)p+=m+'分';if(sec||!p)p+=sec+'秒';return p}
 function fmtN(n){return n.toLocaleString('ja-JP')}
 function fmtKM(n){if(n>=1000000)return (Math.round(n/100000)/10)+'M';if(n>=1000)return (Math.round(n/100)/10)+'K';return ''}
-function cellN(n){const k=fmtKM(n);return '<td>'+fmtN(n)+(k?'<br><span style="color:#a08c5f;font-size:11px">'+k+'</span>':'')+'</td>'}
+function cellN(n){const k=fmtKM(n);return '<td>'+(k?'<span style="color:#a08c5f;font-size:11px">'+k+'</span><br>':'')+fmtN(n)+'</td>'}
 function preText(b,lv){if(b==='拠点')return PRE['拠点'][lv]||'';return PRE[b]||''}
 function render(){
  [...tabs.children].forEach(x=>x.classList.toggle('on',x.dataset.b===cur));
