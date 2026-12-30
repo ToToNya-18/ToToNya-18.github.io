@@ -86,7 +86,7 @@ function setSupport(v){support=Math.min(30,Math.max(0,Math.round(v)||0));supInpu
 supInput.value=support;
 document.getElementById('supMinus').onclick=()=>setSupport(support-1);
 document.getElementById('supPlus').onclick=()=>setSupport(support+1);
-supInput.onchange=()=>setSupport(parseInt(supInput.value,10));
+supInput.oninput=()=>setSupport(parseInt(supInput.value,10));
 
 window.addEventListener('resize',render);
 render();
