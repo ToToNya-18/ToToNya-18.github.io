@@ -26,8 +26,14 @@ th:first-child,td:first-child{text-align:left}
 th{color:#8a7a55;font-size:12px}
 .note{font-size:12px;color:#999;margin-top:7px}
 .hint{color:#999;font-size:13px}
+.support{display:flex;align-items:center;gap:8px;padding:8px 12px 2px;font-size:14px;flex-wrap:wrap}
+.support button{width:34px;height:34px;border-radius:50%;border:1px solid #c9bfa8;background:#fff;font-size:17px;line-height:1}
+.support input{width:56px;text-align:center;font-size:16px;padding:6px 4px;border:1px solid #c9bfa8;border-radius:8px;background:#fff}
+.support .hint2{font-size:12px;color:#8a7a55}
+.boost{color:#c2571b;font-size:12px}
 </style></head><body>
 <header><h1>エバスト研究ツリー</h1><div class="sub">スマホでは上から下へ、PCでは左から右へ進むツリーです。研究をタップすると下にレベル1〜5の資源量と補正なし研究時間が表示されます。紫色は最大Lv1の解放系です。<br>資源量の大半は概算、叡智のLv2〜5時間は推定です。</div></header>
+<div class="support"><span>支援</span><button id="supMinus" aria-label="支援を減らす">−</button><input id="supInput" type="number" min="0" max="30" step="1" inputmode="numeric"><button id="supPlus" aria-label="支援を増やす">＋</button><span class="hint2">上限30・1支援で時間1%短縮</span></div>
 <div class="bar"><div class="tabs" id="tabs"></div></div>
 <div id="wrap"><div id="stage"></div></div>
 <div id="detail"><span class="hint">研究をタップしてください。</span></div>
@@ -71,13 +77,24 @@ function render(){
   el.onclick=()=>{sel=n.id;render();show(n,byId)};stage.appendChild(el);}
  if(!sel)detail.innerHTML='<span class="hint">研究をタップしてください。</span>';
 }
-function show(n,byId){
+function show(n,byId){window.__reshow=()=>show(n,byId);
  const pre=n.pre.length?n.pre.map(p=>{const a=byId[p.id];return (a?label(a):p.id)+' Lv'+p.lv}).join('、'):'なし（最初から研究できます）';
  detail.innerHTML='<h2>'+cur+'：'+label(n)+'</h2><div class="pre">前提: '+pre+'　／　必要研究所Lv'+n.bld+'・最大Lv'+n.max+'</div>'+
  '<table><tr><th>レベル</th><th>時間</th><th>食料</th><th>木材</th><th>金属</th><th>エーテル</th></tr>'+
  n.levels.map(l=>'<tr><td>Lv'+l.lv+(l.est?' 推定':'')+'</td><td>'+l.time+'</td>'+l.res.map(r=>cellN(r)).join('')+'</tr>').join('')+'</table>'+
  (n.approx?'<div class="note">資源量は概算です。</div>':'');
 }
+
+let support=Math.min(30,Math.max(0,parseInt(localStorage.getItem('ebasuto-support')||'0',10)||0));
+const supInput=document.getElementById('supInput');
+function fmtDur(s){s=Math.round(s);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sec=s%60;let p='';if(d)p+=d+'日';if(h)p+=h+'時間';if(m)p+=m+'分';if(sec||!p)p+=sec+'秒';return p}
+function boosted(sec){return support>0&&sec>0?'<br><span class="boost">支援後 '+fmtDur(sec*(1-support/100))+'</span>':''}
+function setSupport(v){support=Math.min(30,Math.max(0,Math.round(v)||0));supInput.value=support;localStorage.setItem('ebasuto-support',support);render();if(window.__reshow)window.__reshow()}
+supInput.value=support;
+document.getElementById('supMinus').onclick=()=>setSupport(support-1);
+document.getElementById('supPlus').onclick=()=>setSupport(support+1);
+supInput.onchange=()=>setSupport(parseInt(supInput.value,10));
+
 render();
 addEventListener('resize',render);
 </script></body></html>
