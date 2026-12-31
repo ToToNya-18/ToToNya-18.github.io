@@ -61,7 +61,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </section>
 
 <section id="brynhildr" class="detail cd" hidden>
-<a class="kansho" href="images/brynhildr.webp" target="_blank" rel="noopener"><img src="images/brynhildr.webp" alt="ブリュンヒルドのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/brynhildr.webp" target="_blank" rel="noopener"><img src="images/brynhildr.webp" alt="ブリュンヒルドのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ブリュンヒルド</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#弓兵ブレイカー</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -115,7 +115,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>子供好きな面もあるが小さい子には怖がられがちで少し悩んでいるらしい。</li><li>無茶をしてでも仲間を守りたいがため、単独行動に出てしまうことも多いらしい。</li><li>その強さや羽に憧れる者が多くイベントでは彼女に仮装するのが人気らしい。</li></ul></section>
 </section>
 <section id="alexia" class="detail cd" hidden>
-<a class="kansho" href="images/alexia.webp" target="_blank" rel="noopener"><img src="images/alexia.webp" alt="アレクシアのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/alexia.webp" target="_blank" rel="noopener"><img src="images/alexia.webp" alt="アレクシアのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>アレクシア</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#風の昂揚</span><span class="chip tg">#歩兵ブレイカー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -167,7 +167,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>ナッツが好きでよく持ち歩いているらしく頼めば少し分けてくれるとか。</li><li>子供たちの面倒をよく見ていたからか即席のゲームを作るのが得意らしい。</li><li>大抵の業務は聞いただけで覚え、説明までできるようになるらしい。</li></ul></section>
 </section>
 <section id="nyx" class="detail cd" hidden>
-<a class="kansho" href="images/nyx.webp" target="_blank" rel="noopener"><img src="images/nyx.webp" alt="ニュクスのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/nyx.webp" target="_blank" rel="noopener"><img src="images/nyx.webp" alt="ニュクスのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ニュクス</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#魔獣キラー</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -216,7 +216,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>意外と最古参であることに誇りがあるらしい。</li><li>書庫で見かけたときは話しかけてはいけない。</li><li>花の中でも青いバラに思い入れがあったらしい。</li></ul></section>
 </section>
 <section id="aria" class="detail cd" hidden>
-<a class="kansho" href="images/aria.webp" target="_blank" rel="noopener"><img src="images/aria.webp" alt="アリア＝ディスのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/aria.webp" target="_blank" rel="noopener"><img src="images/aria.webp" alt="アリア＝ディスのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>アリア＝ディス</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#魔獣コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -270,7 +270,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>家族を捨てた父を嫌いながらも技術面では誰よりも尊敬しているらしい。</li><li>機械や戦艦を我が子のように思い時々話しかけているらしい。</li><li>愛用している武器は自ら改造したものらしい。</li></ul></section>
 </section>
 <section id="shizuno" class="detail cd" hidden>
-<a class="kansho" href="images/shizuno.webp" target="_blank" rel="noopener"><img src="images/shizuno.webp" alt="吉備紫津乃のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/shizuno.webp" target="_blank" rel="noopener"><img src="images/shizuno.webp" alt="吉備紫津乃のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>吉備紫津乃</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#部隊の勇士</span><span class="chip tg">#一撃必勝</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -319,7 +319,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>病にひどく敏感で体調が悪い者に対して過保護になるらしい。</li><li>実力者として知られる彼女だが、師である暁の父親には一度も勝てなかったとか。</li><li>言い寄ってきた男を眼力一つで黙らせたことがあるらしい。</li></ul></section>
 </section>
 <section id="jude" class="detail cd" hidden>
-<a class="kansho" href="images/jude.webp" target="_blank" rel="noopener"><img src="images/jude.webp" alt="ジュードのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/jude.webp" target="_blank" rel="noopener"><img src="images/jude.webp" alt="ジュードのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ジュード</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#防衛リーダー</span><span class="chip tg">#バッファー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -375,7 +375,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>体力には自信があるが、子供と遊ぶ時はその元気さに振り回されているようだ。</li><li>戦闘以外にも色々な手伝いをするためジュードが2人いると噂されたことがある。</li><li>自己犠牲的な性格を周囲に心配されることがあるが、そのこと自体にも頭を悩ませているという。</li></ul></section>
 </section>
 <section id="dariush" class="detail cd" hidden>
-<a class="kansho" href="images/dariush.webp" target="_blank" rel="noopener"><img src="images/dariush.webp" alt="ダリューシュのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/dariush.webp" target="_blank" rel="noopener"><img src="images/dariush.webp" alt="ダリューシュのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ダリューシュ</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#歩兵ブレイカー</span><span class="chip tg">#部隊の勇士</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -430,7 +430,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>自由きままに発言しているのだが、何故か女性から絶大にモテるらしい。</li><li>よく勢いで詩を書く。もっぱら不評だが、彼は他人の声など少しも気にしていないらしい。</li><li>毎朝、馬や鳥に朝の挨拶をしている。動物たちもダリューシュの虜のようだ。</li></ul></section>
 </section>
 <section id="aether" class="detail cd" hidden>
-<a class="kansho" href="images/aether.webp" target="_blank" rel="noopener"><img src="images/aether.webp" alt="アイテールのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/aether.webp" target="_blank" rel="noopener"><img src="images/aether.webp" alt="アイテールのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>アイテール</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -484,7 +484,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>今よりも身長を伸ばしたいらしく、毎晩牛乳を飲むのが彼の日課らしい。</li><li>好き嫌いがなく、たくさん食べる。米粒一つすら残さない姿はまるでハンター。</li><li>怪我をした仲間や動物を見ると率先して手当てをするなど、情の深いところもあるらしい。</li></ul></section>
 </section>
 <section id="savana" class="detail cd" hidden>
-<a class="kansho" href="images/savana.webp" target="_blank" rel="noopener"><img src="images/savana.webp" alt="鋼砕きのサバナのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/savana.webp" target="_blank" rel="noopener"><img src="images/savana.webp" alt="鋼砕きのサバナのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>鋼砕きのサバナ</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#魔獣コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -538,7 +538,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>かなりの酒豪だが飲みすぎると寝落ちてしまうらしい。</li><li>ヴァルトの兄貴分ではあるが面倒事を持ってくる彼に呆れている節がある。</li><li>荒々しい見た目の割に野菜好きのため初対面の相手には驚かれることが多いようだ。</li></ul></section>
 </section>
 <section id="sakuya" class="detail cd" hidden>
-<a class="kansho" href="images/sakuya.webp" target="_blank" rel="noopener"><img src="images/sakuya.webp" alt="サクヤのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/sakuya.webp" target="_blank" rel="noopener"><img src="images/sakuya.webp" alt="サクヤのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>サクヤ</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#騎兵ブレイカー</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -592,7 +592,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>周りから妹扱いされることが多いが、実は大人として見られたいらしい。</li><li>名前まで書いていたプリンを誰かに食べられた時は珍しくキレたらしい。</li><li>恥ずかしくて披露できていないが、持ちネタがいくつかあるらしい。</li></ul></section>
 </section>
 <section id="ivar" class="detail cd" hidden>
-<a class="kansho" href="images/ivar.webp" target="_blank" rel="noopener"><img src="images/ivar.webp" alt="イヴァールのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/ivar.webp" target="_blank" rel="noopener"><img src="images/ivar.webp" alt="イヴァールのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>イヴァール</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#魔獣コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -646,7 +646,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>元々は貴族らしく剣と盾を装備していたが「ありきたりでつまらない」という理由で剣と斧の二刀流に変えたらしい。</li><li>美鈴、早雲ら天狗族にも彼の美的センサーは反応しているらしい。</li><li>腹筋を見せるような服装は、イルドリムにいた頃から寒さを我慢してでも貫き通しているこだわりらしい。</li></ul></section>
 </section>
 <section id="eli" class="detail cd" hidden>
-<a class="kansho" href="images/eli.webp" target="_blank" rel="noopener"><img src="images/eli.webp" alt="エリ＝アノンのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/eli.webp" target="_blank" rel="noopener"><img src="images/eli.webp" alt="エリ＝アノンのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>エリ＝アノン</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -700,7 +700,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>主任研究員時代は常に転職用の履歴書を携帯していたらしい。</li><li>仕事柄コミュニケーション能力が高いが、本来の彼女は内向的らしい。</li><li>元世界での抑圧が大きかったためここに来て一番生き生きとしている一人かもしれない。</li></ul></section>
 </section>
 <section id="raiga" class="detail cd" hidden>
-<a class="kansho" href="images/raiga.webp" target="_blank" rel="noopener"><img src="images/raiga.webp" alt="銀光のライガのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/raiga.webp" target="_blank" rel="noopener"><img src="images/raiga.webp" alt="銀光のライガのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>銀光のライガ</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#勇猛</span><span class="chip tg">#カウンター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -752,7 +752,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>エンバースの身分でどうやっているのかわからないが、頻繁に無一文になるらしい。</li><li>本好きで書庫の常連だが、彼がどこで本を読んでいるのかはユーバーも知らない。</li><li>ヴァルト達と飲み比べ大会を開き、食堂を半壊させたことがあるらしい。</li></ul></section>
 </section>
 <section id="hakuyuki" class="detail cd" hidden>
-<a class="kansho" href="images/hakuyuki.webp" target="_blank" rel="noopener"><img src="images/hakuyuki.webp" alt="白幽姫のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/hakuyuki.webp" target="_blank" rel="noopener"><img src="images/hakuyuki.webp" alt="白幽姫のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>白幽姫</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#風の昂揚</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -809,7 +809,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>戦場でも豪華な着物を着ているが、汚したくない一心で本気を出せるからとのこと。</li><li>大人びて見えるが年相応のセンスも持ちこちらの世界の流行も把握しているらしい。</li><li>美意識の高さからか、机の上の物の配置が気に入らないと集中できなくなるらしい。</li></ul></section>
 </section>
 <section id="rain" class="detail cd" hidden>
-<a class="kansho" href="images/rain.webp" target="_blank" rel="noopener"><img src="images/rain.webp" alt="レインのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/rain.webp" target="_blank" rel="noopener"><img src="images/rain.webp" alt="レインのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>レイン</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#勇猛</span><span class="chip tg">#不浄コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -863,7 +863,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>口癖の「グランシェルトの騎士として！」は文脈によって意味が変わるらしい。</li><li>料理が得意だと主張し時々スープを作るが評判はイマイチらしい。</li><li>元の世界で飛空艇乗りだったため、アニマ・アルカには興味津々らしい。</li></ul></section>
 </section>
 <section id="zidane" class="detail cd" hidden>
-<a class="kansho" href="images/zidane.webp" target="_blank" rel="noopener"><img src="images/zidane.webp" alt="ジタンのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/zidane.webp" target="_blank" rel="noopener"><img src="images/zidane.webp" alt="ジタンのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ジタン</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#逆境昂揚</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -927,7 +927,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>レンゴクに迷い込んで早々、アニマ・アルカで盗みを繰り返していたらしい。</li><li>アニマ・アルカに劇場を作ろうとマスターに直談判しているらしい。</li><li>シッポ仲間でノリの近いヴァルトとは仲良くしているらしい。</li></ul></section>
 </section>
 <section id="hemera" class="detail cd" hidden>
-<a class="kansho" href="images/hemera.webp" target="_blank" rel="noopener"><img src="images/hemera.webp" alt="ヘーメラーのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/hemera.webp" target="_blank" rel="noopener"><img src="images/hemera.webp" alt="ヘーメラーのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ヘーメラー</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">統率</span><span class="chip tg">#オールリーダー</span><span class="chip tg">#勇猛</span><span class="chip tg">#堕天コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -981,7 +981,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>元の世界での記憶が曖昧になっており、ニュクスとは少しぎこちないらしい。</li><li>過去のトラウマから病院嫌いで、ソフィアがいつも心配しているらしい。</li><li>レンゴクに召喚された今でも、潜在的に「魔獣化」の兆候が残っているらしい。</li></ul></section>
 </section>
 <section id="heranea" class="detail cd" hidden>
-<a class="kansho" href="images/heranea.webp" target="_blank" rel="noopener"><img src="images/heranea.webp" alt="ヘラ＝ネアのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/heranea.webp" target="_blank" rel="noopener"><img src="images/heranea.webp" alt="ヘラ＝ネアのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ヘラ＝ネア</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#騎兵ブレイカー</span><span class="chip tg">#部隊の勇士</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1031,7 +1031,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>被っている帽子は使い魔であり、本人の代わりによくしゃべるらしい。</li><li>強力な魔力により、未来視ともいえる予知能力を持つとされている。</li><li>同じ長命種であるマエル＝イッドのことは気が遠くなるほど昔から知っているらしい。</li></ul></section>
 </section>
 <section id="urfaswim" class="detail cd" hidden>
-<a class="kansho" href="images/urfaswim.webp" target="_blank" rel="noopener"><img src="images/urfaswim.webp" alt="ウルファ［遊泳］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/urfaswim.webp" target="_blank" rel="noopener"><img src="images/urfaswim.webp" alt="ウルファ［遊泳］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ウルファ［遊泳］</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#勇猛</span><span class="chip tg">#俊足</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1081,7 +1081,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>水着姿で季節も場所も問わずどこにでも出没する。初めの頃は皆に驚かれたが次第に何も言われなくなった。</li><li>プールの管理を任されており、清掃や手入れを欠かさず行っている。その仕事ぶりには定評がある。</li><li>水に浮かないため、浮き輪が手放せない。サクヤと共に水泳の練習に励んでいたが現在もまだ潜水しかできないようだ。</li></ul></section>
 </section>
 <section id="epure" class="detail cd" hidden>
-<a class="kansho" href="images/epure.webp" target="_blank" rel="noopener"><img src="images/epure.webp" alt="闇酔いのエプレのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/epure.webp" target="_blank" rel="noopener"><img src="images/epure.webp" alt="闇酔いのエプレのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>闇酔いのエプレ</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#意地の奮闘</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1133,7 +1133,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>マスターを物陰から覗き見る姿が偵察兵に目撃されており、密偵と間違えられたことがあるらしい。</li><li>小声でぼそぼそ話すため、ホステス時代は相手に顔を近づけて会話していた。それが一部で「ガチ恋距離」だと好評だったそう。</li><li>なにかと刻みたがるニュクスに「よかったら」とリボンを差し出して引かれたことがあるらしい。</li></ul></section>
 </section>
 <section id="nier2b" class="detail cd" hidden>
-<a class="kansho" href="images/nier2b.webp" target="_blank" rel="noopener"><img src="images/nier2b.webp" alt="2Bのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/nier2b.webp" target="_blank" rel="noopener"><img src="images/nier2b.webp" alt="2Bのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>2B</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#火の昂揚</span><span class="chip tg">#逆境昂揚</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1185,7 +1185,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>B型はバトルに特化したモデル。近接戦闘を最も得意としている。</li><li>『さん』付けなど、名前を呼ぶときに敬称は要らないらしい。</li><li>スリーサイズは84cm、56cm、88cm　体重148.8kg</li><li>とある真っ白な街からレンゴクに迷い込んだようだが原因は不明。</li></ul></section>
 </section>
 <section id="kaine" class="detail cd" hidden>
-<a class="kansho" href="images/kaine.webp" target="_blank" rel="noopener"><img src="images/kaine.webp" alt="カイネのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/kaine.webp" target="_blank" rel="noopener"><img src="images/kaine.webp" alt="カイネのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>カイネ</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#闘志の鼓動</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1235,7 +1235,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>「月の涙」の髪飾りは、亡き祖母の形見。</li><li>『下着女』と呼ばれる事があるらしい。</li><li>気に入らないことには暴力で対応するなど、きわめて社会性を欠いている。</li><li>とある深い森を彷徨っている間に何故かレンゴクに迷い込んでいたという。</li></ul></section>
 </section>
 <section id="nyxblue" class="detail cd" hidden>
-<a class="kansho" href="images/nyxblue.webp" target="_blank" rel="noopener"><img src="images/nyxblue.webp" alt="ニュクス［蒼炎］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/nyxblue.webp" target="_blank" rel="noopener"><img src="images/nyxblue.webp" alt="ニュクス［蒼炎］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ニュクス［蒼炎］</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#弓兵ブレイカー</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1285,7 +1285,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>プロメテアでの因子の改造によってニュクスはこの姿に変化した。</li><li>この姿はかつてのニュクスの強くありたいという願いが具現化したもの。</li><li>アニマ・アルカの子供達には、かっこいいと人気である。</li></ul></section>
 </section>
 <section id="alef" class="detail cd" hidden>
-<a class="kansho" href="images/alef.webp" target="_blank" rel="noopener"><img src="images/alef.webp" alt="アレフのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/alef.webp" target="_blank" rel="noopener"><img src="images/alef.webp" alt="アレフのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>アレフ</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#逆境昂揚</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1336,7 +1336,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>声が大きくてガラの悪いアイテールがとても苦手らしい。</li><li>普段はとても声が小さいが、ライラが隣にいると少しだけ大きい声が出せるらしい。</li><li>癖で気配を消してしまうため、近くにいても気付かれずに丸一日経ってしまったこともあるらしい。</li></ul></section>
 </section>
 <section id="gaia" class="detail cd" hidden>
-<a class="kansho" href="images/gaia.webp" target="_blank" rel="noopener"><img src="images/gaia.webp" alt="ガイアのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/gaia.webp" target="_blank" rel="noopener"><img src="images/gaia.webp" alt="ガイアのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ガイア</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#土の昂揚</span><span class="chip tg">#勇猛</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1387,7 +1387,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>母子の絆を探求していた彼女にとってレンゴクは“答え合わせタイム”らしい。</li><li>ウラノスとは距離を取っておりふたりの関係は一部の者以外知らない。</li><li>痛くない手術が得意。痛くなさ過ぎて逆に怖いと評判。</li></ul></section>
 </section>
 <section id="jinny" class="detail cd" hidden>
-<a class="kansho" href="images/jinny.webp" target="_blank" rel="noopener"><img src="images/jinny.webp" alt="ジニーのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/jinny.webp" target="_blank" rel="noopener"><img src="images/jinny.webp" alt="ジニーのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ジニー</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#風の昂揚</span><span class="chip tg">#逆境昂揚</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1439,7 +1439,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>珍しいお宝を求めて、勝手に部隊についていってしまうことがあるらしい。</li><li>おじいちゃんっ子だったため、老人エンバースを見ると祖父を思い出してしまうらしい。</li><li>杖を中心に戦うが、様々な武器の扱いに長けており、剣を使うこともできるらしい。</li></ul></section>
 </section>
 <section id="stella" class="detail cd" hidden>
-<a class="kansho" href="images/stella.webp" target="_blank" rel="noopener"><img src="images/stella.webp" alt="ステラのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/stella.webp" target="_blank" rel="noopener"><img src="images/stella.webp" alt="ステラのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ステラ</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">統率</span><span class="chip tg">#オールリーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#集結シールダー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1491,7 +1491,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>実戦投入された初の部隊ではジュードと同じ部隊に配属されていたらしい。</li><li>他者に対して適切な距離を保ち続けていた弊害か、極端に近寄られると恥ずかしがる一面もあるらしい。</li><li>大抵のことは対処できてしまうため、厄介者や癖のある人物と関わることが多く、苦労も多いが、そこまで嫌でもないらしい。</li></ul></section>
 </section>
 <section id="elfriede" class="detail cd" hidden>
-<a class="kansho" href="images/elfriede.webp" target="_blank" rel="noopener"><img src="images/elfriede.webp" alt="エルフリーデのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/elfriede.webp" target="_blank" rel="noopener"><img src="images/elfriede.webp" alt="エルフリーデのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>エルフリーデ</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#闇の昂揚</span><span class="chip tg">#援護アタッカー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1543,7 +1543,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>面倒見が良い性格で、困っている人がいるとつい手を貸してしまうらしい。</li><li>自身の黒い翼を嫌っているが、毎晩の羽毛ケアは絶対に欠かさないらしい。</li><li>レンゴクに来て最も衝撃的だったのは翼の色を全く気にすることのないアニマ・アルカの人々だったらしい。</li></ul></section>
 </section>
 <section id="erika" class="detail cd" hidden>
-<a class="kansho" href="images/erika.webp" target="_blank" rel="noopener"><img src="images/erika.webp" alt="エーリカのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/erika.webp" target="_blank" rel="noopener"><img src="images/erika.webp" alt="エーリカのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>エーリカ</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#風の昂揚</span><span class="chip tg">#意地の奮闘</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1595,7 +1595,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>日々の小さな「良かったこと」をノートに書き留めているらしい。</li><li>強くなるためひとりで訓練場に行くも、中から聞こえる激しい音と声に萎縮してしまったことがあるらしい。</li><li>年格好が近く、同じ黒い翼を持つ美鈴と仲良くなりたいらしい。</li></ul></section>
 </section>
 <section id="majinfina" class="detail cd" hidden>
-<a class="kansho" href="images/majinfina.webp" target="_blank" rel="noopener"><img src="images/majinfina.webp" alt="魔人フィーナのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/majinfina.webp" target="_blank" rel="noopener"><img src="images/majinfina.webp" alt="魔人フィーナのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>魔人フィーナ</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#闇の昂揚</span><span class="chip tg">#逆境昂揚</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1647,7 +1647,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>クールで近寄りがたい雰囲気があるが、実はかなり面倒見がいいらしい。</li><li>もうひとりのフィーナは、恋のライバルらしい。</li><li>ザラの耳やしっぽを触ってみたくてうずうずしているらしい。</li></ul></section>
 </section>
 <section id="epuresummer" class="detail cd" hidden>
-<a class="kansho" href="images/epuresummer.webp" target="_blank" rel="noopener"><img src="images/epuresummer.webp" alt="エプレ［情夏］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/epuresummer.webp" target="_blank" rel="noopener"><img src="images/epuresummer.webp" alt="エプレ［情夏］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>エプレ［情夏］</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#土の昂揚</span><span class="chip tg">#援護アタッカー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1698,7 +1698,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>水着を買う際、入店までに2時間、選ぶのに4時間、購入に踏み切るのに3時間かかったらしい。</li><li>試着室から出てきたエプレを見て、ニャマとチモシーは無言で手を取り合ったらしい。</li><li>帰宅してから激しい後悔にさいなまれ、プールに顔を出すのにさらに2日の時を要したらしい。</li></ul></section>
 </section>
 <section id="urfa" class="detail cd" hidden>
-<a class="kansho" href="images/urfa.webp" target="_blank" rel="noopener"><img src="images/urfa.webp" alt="ウルファのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/urfa.webp" target="_blank" rel="noopener"><img src="images/urfa.webp" alt="ウルファのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ウルファ</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#魔獣コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1752,7 +1752,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>よく艦内の仕事を手伝っているが、かえって手間がかかると船員からクレームが入っているらしい。</li><li>マスターとメリケが喧嘩したらどちらの味方をするか、という質問をされ数時間気絶したらしい。</li><li>買い物上手の評判があり、ショップ店長のザラが助手として目をつけているらしい。</li></ul></section>
 </section>
 <section id="sigurdrifasosou" class="detail cd" hidden>
-<a class="kansho" href="images/sigurdrifasosou.webp" target="_blank" rel="noopener"><img src="images/sigurdrifasosou.webp" alt="シグルドリーヴァ［葬姫］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/sigurdrifasosou.webp" target="_blank" rel="noopener"><img src="images/sigurdrifasosou.webp" alt="シグルドリーヴァ［葬姫］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>シグルドリーヴァ［葬姫］</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#弓兵ブレイカー</span><span class="chip tg">#光の昂揚</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1807,7 +1807,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="lightning" class="detail cd" hidden>
-<a class="kansho" href="images/lightning.webp" target="_blank" rel="noopener"><img src="images/lightning.webp" alt="ライトニングのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/lightning.webp" target="_blank" rel="noopener"><img src="images/lightning.webp" alt="ライトニングのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ライトニング</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#宝庫ブレイカー</span><span class="chip tg">#闘志の鼓動</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1863,7 +1863,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="sigurdrifa" class="detail cd" hidden>
-<a class="kansho" href="images/sigurdrifa.webp" target="_blank" rel="noopener"><img src="images/sigurdrifa.webp" alt="シグルドリーヴァのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/sigurdrifa.webp" target="_blank" rel="noopener"><img src="images/sigurdrifa.webp" alt="シグルドリーヴァのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>シグルドリーヴァ</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">統率</span><span class="chip tg">#オールリーダー</span><span class="chip tg">#魔獣コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1918,7 +1918,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="chaos" class="detail cd" hidden>
-<a class="kansho" href="images/chaos.webp" target="_blank" rel="noopener"><img src="images/chaos.webp" alt="ケイオスのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/chaos.webp" target="_blank" rel="noopener"><img src="images/chaos.webp" alt="ケイオスのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ケイオス</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#魔獣キラー</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -1972,7 +1972,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="seapi" class="detail cd" hidden>
-<a class="kansho" href="images/seapi.webp" target="_blank" rel="noopener"><img src="images/seapi.webp" alt="シーピーのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/seapi.webp" target="_blank" rel="noopener"><img src="images/seapi.webp" alt="シーピーのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>シーピー</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#カウンター</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2030,7 +2030,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="noah" class="detail cd" hidden>
-<a class="kansho" href="images/noah.webp" target="_blank" rel="noopener"><img src="images/noah.webp" alt="ノア＝レスのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/noah.webp" target="_blank" rel="noopener"><img src="images/noah.webp" alt="ノア＝レスのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ノア＝レス</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">統率</span><span class="chip tg">#オールリーダー</span><span class="chip tg">#集結リーダー</span><span class="chip tg">#破壊者</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2086,7 +2086,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="merike" class="detail cd" hidden>
-<a class="kansho" href="images/merike.webp" target="_blank" rel="noopener"><img src="images/merike.webp" alt="メリケのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/merike.webp" target="_blank" rel="noopener"><img src="images/merike.webp" alt="メリケのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>メリケ</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#防衛リーダー</span><span class="chip tg">#バッファー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2146,7 +2146,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="liam" class="detail cd" hidden>
-<a class="kansho" href="images/liam.webp" target="_blank" rel="noopener"><img src="images/liam.webp" alt="リアムのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/liam.webp" target="_blank" rel="noopener"><img src="images/liam.webp" alt="リアムのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>リアム</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#歩兵ブレイカー</span><span class="chip tg">#一撃必勝</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2205,7 +2205,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="mael" class="detail cd" hidden>
-<a class="kansho" href="images/mael.webp" target="_blank" rel="noopener"><img src="images/mael.webp" alt="マエル＝イッドのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/mael.webp" target="_blank" rel="noopener"><img src="images/mael.webp" alt="マエル＝イッドのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>マエル＝イッド</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">統率</span><span class="chip tg">#オールリーダー</span><span class="chip tg">#集結リーダー</span><span class="chip tg">#破壊者</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2261,7 +2261,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="yuna" class="detail cd" hidden>
-<a class="kansho" href="images/yuna.webp" target="_blank" rel="noopener"><img src="images/yuna.webp" alt="ユウナのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/yuna.webp" target="_blank" rel="noopener"><img src="images/yuna.webp" alt="ユウナのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ユウナ</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#光の昂揚</span><span class="chip tg">#意地の奮闘</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2313,7 +2313,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>生真面目な性格同士のためか、ニュクスと馬が合うようで、ときどき彼女の訓練の手伝いをしている。</li><li>滅びと隣合わせの世界からきたこともありかつてエンバースたちが生きた世界に興味があるらしい。</li><li>旅には慣れているが、スピラでは基本的に徒歩の旅だったためアニマ・アルカの船旅になかなかなじめないらしい。</li></ul></section>
 </section>
 <section id="geraldesca" class="detail cd" hidden>
-<a class="kansho" href="images/geraldesca.webp" target="_blank" rel="noopener"><img src="images/geraldesca.webp" alt="ゲラルデスカのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/geraldesca.webp" target="_blank" rel="noopener"><img src="images/geraldesca.webp" alt="ゲラルデスカのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ゲラルデスカ</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2363,7 +2363,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>アニマ・アルカの研究所を気に入ってよく足を運ぶ。フランチェスカとも親しく議論を交わしている様子。</li><li>元の世界では遺伝子分野を専門とした研究職に就いていたらしい。</li><li>尊大な態度と裏腹に意外と面倒見がよい。本人曰く、子どもは嫌いだとか。</li></ul></section>
 </section>
 <section id="gustave" class="detail cd" hidden>
-<a class="kansho" href="images/gustave.webp" target="_blank" rel="noopener"><img src="images/gustave.webp" alt="ギュスターヴのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/gustave.webp" target="_blank" rel="noopener"><img src="images/gustave.webp" alt="ギュスターヴのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ギュスターヴ</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#火の昂揚</span><span class="chip tg">#一撃必勝</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2420,7 +2420,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="valt" class="detail cd" hidden>
-<a class="kansho" href="images/valt.webp" target="_blank" rel="noopener"><img src="images/valt.webp" alt="星吠えのヴァルトのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/valt.webp" target="_blank" rel="noopener"><img src="images/valt.webp" alt="星吠えのヴァルトのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>星吠えのヴァルト</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#魔獣キラー</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2478,7 +2478,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="laila" class="detail cd" hidden>
-<a class="kansho" href="images/laila.webp" target="_blank" rel="noopener"><img src="images/laila.webp" alt="ライラのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/laila.webp" target="_blank" rel="noopener"><img src="images/laila.webp" alt="ライラのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ライラ</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#歩兵ブレイカー</span><span class="chip tg">#雷の昂揚</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2533,7 +2533,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="fina" class="detail cd" hidden>
-<a class="kansho" href="images/fina.webp" target="_blank" rel="noopener"><img src="images/fina.webp" alt="フィーナのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/fina.webp" target="_blank" rel="noopener"><img src="images/fina.webp" alt="フィーナのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>フィーナ</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#部隊の勇士</span><span class="chip tg">#一撃必勝</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2584,7 +2584,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>レンゴクに来る以前から記憶喪失なため、意外とすんなり適応できているらしい。</li><li>紫津乃に母性を感じて懐いているらしい。</li><li>クリスタルの近くで人格が変わった、という報告が上がっている。</li></ul></section>
 </section>
 <section id="nott" class="detail cd" hidden>
-<a class="kansho" href="images/nott.webp" target="_blank" rel="noopener"><img src="images/nott.webp" alt="ノートのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/nott.webp" target="_blank" rel="noopener"><img src="images/nott.webp" alt="ノートのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ノート</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2643,7 +2643,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </ul></section>
 </section>
 <section id="birandi" class="detail cd" hidden>
-<a class="kansho" href="images/birandi.webp" target="_blank" rel="noopener"><img src="images/birandi.webp" alt="大角のビランディのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/birandi.webp" target="_blank" rel="noopener"><img src="images/birandi.webp" alt="大角のビランディのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>大角のビランディ</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#意地の奮闘</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2695,7 +2695,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>艦の買い物リストに勝手に酒類を追加してザラを困らせているらしい。</li><li>基本的に『バンビちゃん』は禁句だが、子どもたちにそう呼ばれた際は引きつった笑顔で手を振ったらしい。</li><li>とりあえずおだてておけば奢ってもらえるが、礼儀に欠けているとキツめにシメられるらしい。</li></ul></section>
 </section>
 <section id="bibi" class="detail cd" hidden>
-<a class="kansho" href="images/bibi.webp" target="_blank" rel="noopener"><img src="images/bibi.webp" alt="ビビのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/bibi.webp" target="_blank" rel="noopener"><img src="images/bibi.webp" alt="ビビのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ビビ</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#一撃必勝</span><span class="chip tg">#闘志の鼓動</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2745,7 +2745,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>ショップを手伝っているらしく、街中を奔走する姿を確認できる。</li><li>帽子を落としそうになって以来、甲板から地上を覗き込むのはやめたらしい。</li><li>「黒魔法」はレンゴクにとって未知の領域で、密かに学会を震撼させたらしい。</li></ul></section>
 </section>
 <section id="uranos" class="detail cd" hidden>
-<a class="kansho" href="images/uranos.webp" target="_blank" rel="noopener"><img src="images/uranos.webp" alt="ウラノスのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/uranos.webp" target="_blank" rel="noopener"><img src="images/uranos.webp" alt="ウラノスのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ウラノス</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">弓兵</span><span class="chip tg">#資源地ガーダー</span><span class="chip tg">#金属ピッカー</span><span class="chip tg">#資源ハーベスター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2795,7 +2795,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>自身の出生を気にせず、親身に接してくれたアイテールには特別な感情を抱いている。</li><li>本心を全く顔に出さないためポーカーやババ抜きが異様に強いらしい。</li><li>“母”や“研究”など多くのトラウマワードを抱えているため、マスターの記憶喪失を羨ましく思うこともあるとか。</li></ul></section>
 </section>
 <section id="sakuyasummer" class="detail cd" hidden>
-<a class="kansho" href="images/sakuyasummer.webp" target="_blank" rel="noopener"><img src="images/sakuyasummer.webp" alt="サクヤ［爽涼］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/sakuyasummer.webp" target="_blank" rel="noopener"><img src="images/sakuyasummer.webp" alt="サクヤ［爽涼］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>サクヤ［爽涼］</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#騎兵ブレイカー</span><span class="chip tg">#出撃即攻</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2847,7 +2847,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>プールの管理人であるウルファに頼んで掃除を手伝っていたらしい。</li><li>プール開きの前日は、楽しみのあまりなかなか寝付けなかったらしい。</li><li>アレクシアには花柄でフリルのついたガーリーな水着を勧められたが、一目惚れしたセーラー水着に決めた。</li></ul></section>
 </section>
 <section id="erebos" class="detail cd" hidden>
-<a class="kansho" href="images/erebos.webp" target="_blank" rel="noopener"><img src="images/erebos.webp" alt="エレボスのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/erebos.webp" target="_blank" rel="noopener"><img src="images/erebos.webp" alt="エレボスのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>エレボス</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">騎兵</span><span class="chip tg">#資源地ガーダー</span><span class="chip tg">#資源ハーベスター</span><span class="chip tg">#バッファー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2893,7 +2893,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>若い見た目から想像がつかないが元々はケイオスの師だったらしい。</li><li>エレボスに何かを質問するといつも難解な言葉で返され余計に謎が深まると評判だ。</li><li>素性を深く探るのはやめた方が良い。前任の執筆者の行方が今もわからない。</li></ul></section>
 </section>
 <section id="kielgan" class="detail cd" hidden>
-<a class="kansho" href="images/kielgan.webp" target="_blank" rel="noopener"><img src="images/kielgan.webp" alt="キエル＝ガンのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/kielgan.webp" target="_blank" rel="noopener"><img src="images/kielgan.webp" alt="キエル＝ガンのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>キエル＝ガン</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">弓兵</span><span class="chip tg">#精霊キラー</span><span class="chip tg">#精霊コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2943,7 +2943,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>ヘルメットは、実は夏用と冬用に使い分けがあるらしい。</li><li>好きな本の話が話題に上がると、声がワントーン明るくなる。</li><li>実はお喋り好きと自称するが、あまり彼に話しかける人を見たことはない。</li></ul></section>
 </section>
 <section id="condwin" class="detail cd" hidden>
-<a class="kansho" href="images/condwin.webp" target="_blank" rel="noopener"><img src="images/condwin.webp" alt="コン＝ドウィンのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/condwin.webp" target="_blank" rel="noopener"><img src="images/condwin.webp" alt="コン＝ドウィンのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>コン＝ドウィン</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">弓兵</span><span class="chip tg">#悪魔キラー</span><span class="chip tg">#弓兵進軍リーダー</span><span class="chip tg">#金属ピッカー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -2989,7 +2989,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>細かいことは忘れがちで、研究所長時代は記憶に無い事業が複数動いていたらしい。</li><li>研究熱心だが意外と活動的で、実地訓練と称してよく戦場に駆り出していたらしい。</li><li>味方からも色々と警戒されており、戦闘中は近寄らない者もいるとか。</li></ul></section>
 </section>
 <section id="gwynlin" class="detail cd" hidden>
-<a class="kansho" href="images/gwynlin.webp" target="_blank" rel="noopener"><img src="images/gwynlin.webp" alt="グウィン＝リンのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/gwynlin.webp" target="_blank" rel="noopener"><img src="images/gwynlin.webp" alt="グウィン＝リンのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>グウィン＝リン</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">騎兵</span><span class="chip tg">#堕天キラー</span><span class="chip tg">#堕天コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3039,7 +3039,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>花が好きだが友として見ている節があるため彼女の目の前で摘むのは避けた方がよい。</li><li>堅物に見られがちだが植物に囲まれてにこやかな表情を見せることがあるようだ。</li><li>科学技術を嫌う彼女が唯一携行する望遠鏡はアリア＝ディスに押し付けられた物らしい。</li></ul></section>
 </section>
 <section id="misuzu" class="detail cd" hidden>
-<a class="kansho" href="images/misuzu.webp" target="_blank" rel="noopener"><img src="images/misuzu.webp" alt="鵤美鈴のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/misuzu.webp" target="_blank" rel="noopener"><img src="images/misuzu.webp" alt="鵤美鈴のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>鵤美鈴</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#歩兵ブレイカー</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3085,7 +3085,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>時々甘味を食べ歩く姿を目撃されているが早雲に見つからないよう忍んでいるらしい。</li><li>動物好きだが触り方が荒いのでよく猫などに逃げられているようだ。</li><li>難解な言葉を使おうとすることがあるが、意味はほとんどわかっていないらしい。</li></ul></section>
 </section>
 <section id="soun" class="detail cd" hidden>
-<a class="kansho" href="images/soun.webp" target="_blank" rel="noopener"><img src="images/soun.webp" alt="葉早雲のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/soun.webp" target="_blank" rel="noopener"><img src="images/soun.webp" alt="葉早雲のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>葉早雲</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">弓兵</span><span class="chip tg">#超獣キラー</span><span class="chip tg">#超獣コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3135,7 +3135,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>紳士的ではあるが自分の欲に忠実で酒や美人には目がないらしい。</li><li>なんだかんだ言いつつ美鈴のことは我が子のように可愛がっている節がある。</li><li>彼が入れるお茶はお店で飲むよりも美味しいらしい。</li></ul></section>
 </section>
 <section id="akatsuki" class="detail cd" hidden>
-<a class="kansho" href="images/akatsuki.webp" target="_blank" rel="noopener"><img src="images/akatsuki.webp" alt="朱天暁のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/akatsuki.webp" target="_blank" rel="noopener"><img src="images/akatsuki.webp" alt="朱天暁のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>朱天暁</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#騎兵ブレイカー</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3182,7 +3182,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>子供扱いされると烈火のごとく怒るらしく扱いに困っている者もいるとのこと。</li><li>生まれながらに傑出した腕力を持つとされ彼の金棒は力自慢の兵士にも持てないほどらしい。</li><li>今でも紫津乃には頭が上がらず、一緒にいるとまさに子供のようだという。</li></ul></section>
 </section>
 <section id="timothy" class="detail cd" hidden>
-<a class="kansho" href="images/timothy.webp" target="_blank" rel="noopener"><img src="images/timothy.webp" alt="月歌いのチモシーのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/timothy.webp" target="_blank" rel="noopener"><img src="images/timothy.webp" alt="月歌いのチモシーのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>月歌いのチモシー</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">歩兵</span><span class="chip tg">#資源地ガーダー</span><span class="chip tg">#木材ピッカー</span><span class="chip tg">#資源ハーベスター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3228,7 +3228,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>普段は温厚な彼女だがマナー違反をした人に静かに怒る姿を目撃されている。</li><li>ニャマを甘やかし過ぎている節があり彼女が調子に乗る一因とも言われている。</li><li>蒼牛亭とは店が隣同士だったらしくヴァルト達とは色々因縁があるらしい。</li></ul></section>
 </section>
 <section id="nyama" class="detail cd" hidden>
-<a class="kansho" href="images/nyama.webp" target="_blank" rel="noopener"><img src="images/nyama.webp" alt="爪撫でのニャマのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/nyama.webp" target="_blank" rel="noopener"><img src="images/nyama.webp" alt="爪撫でのニャマのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>爪撫でのニャマ</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">歩兵</span><span class="chip tg">#不浄キラー</span><span class="chip tg">#不浄コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3275,7 +3275,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>強敵を相手にした際、味方の敗北にエーテルを賭けてひんしゅくを買ったらしい。</li><li>キラキラしたものには目がなくなんでも自分の物にしたがるらしい。</li><li>どんなに忙しくても爪の手入れだけは絶対に欠かさないようだ。</li></ul></section>
 </section>
 <section id="kara" class="detail cd" hidden>
-<a class="kansho" href="images/kara.webp" target="_blank" rel="noopener"><img src="images/kara.webp" alt="カーラのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/kara.webp" target="_blank" rel="noopener"><img src="images/kara.webp" alt="カーラのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>カーラ</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">騎兵</span><span class="chip tg">#妖魔キラー</span><span class="chip tg">#妖魔コレクター</span><span class="chip tg">#成長促進</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3322,7 +3322,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>褒められたいが自画自賛は嫌なのでいつも他人に言わせる方法を考えている。</li><li>困ったことがあると無意識に羽を触ってしまうらしい。</li><li>自分より目立っている相手はライバルとしてチェックしている。</li></ul></section>
 </section>
 <section id="eir" class="detail cd" hidden>
-<a class="kansho" href="images/eir.webp" target="_blank" rel="noopener"><img src="images/eir.webp" alt="エイルのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/eir.webp" target="_blank" rel="noopener"><img src="images/eir.webp" alt="エイルのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>エイル</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">歩兵</span><span class="chip tg">#機甲キラー</span><span class="chip tg">#食料ピッカー</span><span class="chip tg">#機甲コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3370,7 +3370,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>世間話が長引いているときは態度には出さないが目が笑っていないとか。</li><li>食料にも薬にも毒にもなるきのこを好み、自ら研究したりもしているようだ。</li><li>背中に羽がある美鈴や早雲に親近感を覚え少し興味があるらしい。</li></ul></section>
 </section>
 <section id="aisha" class="detail cd" hidden>
-<a class="kansho" href="images/aisha.webp" target="_blank" rel="noopener"><img src="images/aisha.webp" alt="アイーシャのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/aisha.webp" target="_blank" rel="noopener"><img src="images/aisha.webp" alt="アイーシャのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>アイーシャ</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">歩兵</span><span class="chip tg">#精霊キラー</span><span class="chip tg">#歩兵進軍リーダー</span><span class="chip tg">#精霊コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3417,7 +3417,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>極度な猫舌でホットココアに山盛りの氷を入れている姿が目撃されてる。</li><li>ダリューシュのことは意外と好いているが”あんさつ”リストには残ったままらしい。</li><li>書庫に絵本をもっと増やすよう管理人のユーバーを脅した疑惑がある。</li></ul></section>
 </section>
 <section id="shirin" class="detail cd" hidden>
-<a class="kansho" href="images/shirin.webp" target="_blank" rel="noopener"><img src="images/shirin.webp" alt="シーリーンのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/shirin.webp" target="_blank" rel="noopener"><img src="images/shirin.webp" alt="シーリーンのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>シーリーン</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#俊足</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3463,7 +3463,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>味の濃い料理が好きで、気に入ったものはコースの途中でも再注文するらしい。</li><li>彼女に気に入られたが最後骨の髄まで利用されると言われている。</li><li>苛烈な性格だがアメとムチを使い分けており意外とトラブルを起こした話は聞かない。</li></ul></section>
 </section>
 <section id="karim" class="detail cd" hidden>
-<a class="kansho" href="images/karim.webp" target="_blank" rel="noopener"><img src="images/karim.webp" alt="カリームのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/karim.webp" target="_blank" rel="noopener"><img src="images/karim.webp" alt="カリームのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>カリーム</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">騎兵</span><span class="chip tg">#魔獣キラー</span><span class="chip tg">#機甲キラー</span><span class="chip tg">#機甲コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3510,7 +3510,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>まだまだ現役だが加齢は感じているため、可能なら若い姿で召喚されたかったらしい。</li><li>孤児を引き取って育てていた経験から料理の腕は中々だという噂がある。</li><li>意外と涙もろいが泣いている姿は決して他人には見せないらしい。</li></ul></section>
 </section>
 <section id="shizunoflame" class="detail cd" hidden>
-<a class="kansho" href="images/shizunoflame.webp" target="_blank" rel="noopener"><img src="images/shizunoflame.webp" alt="紫津乃［炎天］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/shizunoflame.webp" target="_blank" rel="noopener"><img src="images/shizunoflame.webp" alt="紫津乃［炎天］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>紫津乃［炎天］</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#逆境昂揚</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3558,7 +3558,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>艦一番の水泳の名手。特に飛び込みからの加速が素晴らしい。勝負を挑んで勝てた者は誰もいないようだ。</li><li>泳ぎ方を教えているうちに、水泳教室が開催されるようになった。指導は厳しいが必ず泳げるようになると評判らしい。</li><li>プールサイドで真昼間からグラスを片手にくつろぐ姿がたびたび目撃されている。グラスの中身は水だという噂だが……？</li></ul></section>
 </section>
 <section id="xiaolei" class="detail cd" hidden>
-<a class="kansho" href="images/xiaolei.webp" target="_blank" rel="noopener"><img src="images/xiaolei.webp" alt="小夜守のシャオレイのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/xiaolei.webp" target="_blank" rel="noopener"><img src="images/xiaolei.webp" alt="小夜守のシャオレイのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>小夜守のシャオレイ</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#カウンター</span><span class="chip tg">#範囲攻撃</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3606,7 +3606,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>ミミズク獣人の特性で夜に強く、夜目が非常に利く。その分、朝には若干弱い。</li><li>目に付いたものになんでも興味を示すが、特にキラキラしたものには目がなく、なんでも持ち帰ろうとする。</li><li>若くして亡くなった姉の遺髪を髪飾りとして付けている。優しくて賢かった姉がそばにいるようで元気をもらえるらしい。</li></ul></section>
 </section>
 <section id="fio" class="detail cd" hidden>
-<a class="kansho" href="images/fio.webp" target="_blank" rel="noopener"><img src="images/fio.webp" alt="フィオのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/fio.webp" target="_blank" rel="noopener"><img src="images/fio.webp" alt="フィオのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>フィオ</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#勇猛</span><span class="chip tg">#妖魔コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3654,7 +3654,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>『檻』で出会った黒い怪物を「カイブツさん」と呼んで親しんでいる。趣味は読書で、特技は、くるくる踊っても目が回らないことらしい。</li><li>この少女を導く『ママ』を自称する不思議な生物がいるらしい。</li><li>とある深い森を彷徨っている間に何故かレンゴクに迷い込んでいたという。</li></ul></section>
 </section>
 <section id="tidus" class="detail cd" hidden>
-<a class="kansho" href="images/tidus.webp" target="_blank" rel="noopener"><img src="images/tidus.webp" alt="ティーダのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/tidus.webp" target="_blank" rel="noopener"><img src="images/tidus.webp" alt="ティーダのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ティーダ</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#部隊の勇士</span><span class="chip tg">#俊足</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3702,7 +3702,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>ヴァルトや他のエンバースたちと、昼食後に甲板でボール遊びをする姿がよく目撃されている。</li><li>陽気で考えるよりもまず行動する性格がビランディに気に入られているらしい。</li><li>実はものまねが得意。アニマ・アルカに乗る者なら誰でも笑う鉄板のネタがあるらしい。</li></ul></section>
 </section>
 <section id="rou" class="detail cd" hidden>
-<a class="kansho" href="images/rou.webp" target="_blank" rel="noopener"><img src="images/rou.webp" alt="ロウのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/rou.webp" target="_blank" rel="noopener"><img src="images/rou.webp" alt="ロウのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ロウ</h2><div class="chips"><span class="chip el" data-e="雷">雷属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#勇猛</span><span class="chip tg">#コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3750,7 +3750,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>初対面の者にも壁がなさすぎて、馴染みの仲のような空気を作り出して困惑させているが、本人は気付いていないらしい。</li><li>幼少期に命を救ってくれた“人類の希望”と称された男に憧れていたらしい。</li><li>良くも悪くも裏表のない性格のため、彼をサポートする人材が優れていればより頼れる存在になるが、相性が悪い者だと一般人レベルの能力しか発揮できないらしい。</li></ul></section>
 </section>
 <section id="kurehaw" class="detail cd" hidden>
-<a class="kansho" href="images/kurehaw.webp" target="_blank" rel="noopener"><img src="images/kurehaw.webp" alt="叢雲昏葉のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/kurehaw.webp" target="_blank" rel="noopener"><img src="images/kurehaw.webp" alt="叢雲昏葉のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>叢雲昏葉</h2><div class="chips"><span class="chip el" data-e="風">風属性</span><span class="chip">弓兵</span><span class="chip tg">#食料ピッカー</span><span class="chip tg">#資源ハーベスター</span><span class="chip tg">#魔獣コレクター</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3798,7 +3798,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>甘いものに目がなく、よく城下町のお菓子屋や甘味屋に通っているが、店主に全く顔を覚えられていないらしい。</li><li>誰にも気づかれずにすぐそばに近寄る様はキエル＝ガンにも一目置かれ、極意を尋ねられたことがあるという。</li><li>元の世界では、旅の途中で残夜と出会い、世話になったことがあるらしい。</li></ul></section>
 </section>
 <section id="vanille" class="detail cd" hidden>
-<a class="kansho" href="images/vanille.webp" target="_blank" rel="noopener"><img src="images/vanille.webp" alt="ヴァニラのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/vanille.webp" target="_blank" rel="noopener"><img src="images/vanille.webp" alt="ヴァニラのキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ヴァニラ</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#背水の陣</span><span class="chip tg">#意地の奮闘</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3847,7 +3847,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>危険に満ちているが自然豊かなレンゴクの地上が、どこか生まれ故郷に似ているらしい。</li><li>好奇心旺盛で、アニマ・アルカのあらゆる場所に興味を持ち、事あるごとにマスターに案内してもらっている。</li><li>草木の匂いが好きだと話したことがきっかけでグウィン＝リンとよく話すようになったらしい。</li></ul></section>
 </section>
 <section id="zanya" class="detail cd" hidden>
-<a class="kansho" href="images/zanya.webp" target="_blank" rel="noopener"><img src="images/zanya.webp" alt="朱天残夜のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/zanya.webp" target="_blank" rel="noopener"><img src="images/zanya.webp" alt="朱天残夜のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>朱天残夜</h2><div class="chips"><span class="chip el" data-e="火">火属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#宝庫ブレイカー</span><span class="chip tg">#火の昂揚</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3894,7 +3894,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>賑やかなことが大好きで社交的な性格のため、出身世界の別なく様々なエンバースたちと交流しているらしい。</li><li>訳あって、刀は抜かず鞘を着けたまま戦うことを信条としているが、それでも真剣の紫津乃と対等に渡り合うことができるらしい。</li><li>実の息子である暁とは、幼い頃に離別したことから、その接し方にはややぎこちなさがあるようだ。</li></ul></section>
 </section>
 <section id="liamyama" class="detail cd" hidden>
-<a class="kansho" href="images/liamyama.webp" target="_blank" rel="noopener"><img src="images/liamyama.webp" alt="リアム［夜魔］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/liamyama.webp" target="_blank" rel="noopener"><img src="images/liamyama.webp" alt="リアム［夜魔］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>リアム［夜魔］</h2><div class="chips"><span class="chip el" data-e="土">土属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#土の昂揚</span><span class="chip tg">#出撃即攻</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3942,7 +3942,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>吸血鬼伝説の調査は、エレボスやエリ＝アノンも手伝ってくれたらしい。</li><li>徹夜で調べ物をして、そのまま訓練に顔を出したら、「本物みたいな顔色だぞ」とジュードにからかわれたらしい。</li><li>もともと血を見るのが苦手なので、“吸血鬼”という存在に漠然と憧れていたようだ。</li></ul></section>
 </section>
 <section id="note" class="detail cd" hidden>
-<a class="kansho" href="images/note.webp" target="_blank" rel="noopener"><img src="images/note.webp" alt="ノート［聖夜］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/note.webp" target="_blank" rel="noopener"><img src="images/note.webp" alt="ノート［聖夜］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ノート［聖夜］</h2><div class="chips"><span class="chip el" data-e="水">水属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#水の昂揚</span><span class="chip tg">#俊足</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
@@ -3990,7 +3990,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <ul><li>衣装のモコモコ感が大好きで、気がつくとついつい触ってしまうらしい。</li><li>街の人々から、いつも子どもたちの面倒を見ているお礼にと、プレゼントをたくさん貰ったらしい。</li><li>シグルドリーヴァやサクヤとジンジャーブレッドづくりにはまっているそうだ。</li></ul></section>
 </section>
 <section id="hakuyuuyaen" class="detail cd" hidden>
-<a class="kansho" href="images/hakuyuuyaen.webp" target="_blank" rel="noopener"><img src="images/hakuyuuyaen.webp" alt="白幽姫［夜宴］のキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/hakuyuuyaen.webp" target="_blank" rel="noopener"><img src="images/hakuyuuyaen.webp" alt="白幽姫［夜宴］のキャラ鑑賞画面" width="840" height="920" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>白幽姫［夜宴］</h2><div class="chips"><span class="chip el" data-e="闇">闇属性</span><span class="chip">歩兵</span><span class="chip tg">#歩兵リーダー</span><span class="chip tg">#勇猛</span><span class="chip tg">#精霊キラー</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
