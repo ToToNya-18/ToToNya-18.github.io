@@ -1,7 +1,7 @@
 // キャラのページとデータ
 document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <section id="brynhildrgasho" class="detail cd" hidden>
-<a class="kansho" href="images/brynhildrgasho.webp" target="_blank" rel="noopener"><img src="images/brynhildrgasho.webp" alt="ブリュンヒルド［賀正］のキャラ鑑賞画面" width="1200" height="553" loading="lazy" decoding="async"></a>
+<a class="kansho" href="images/brynhildrgasho.webp" target="_blank" rel="noopener"><img src="images/brynhildrgasho.webp" alt="ブリュンヒルド［賀正］のキャラ鑑賞画面" width="840" height="991" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ブリュンヒルド［賀正］</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#援護アタッカー</span><span class="chip tg">#闘志の鼓動</span></div></div>
 <div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
 <div class="cd-skills" data-sec="skills">
