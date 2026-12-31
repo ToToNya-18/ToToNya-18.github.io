@@ -1,5 +1,65 @@
 // キャラのページとデータ
 document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
+<section id="brynhildrgasho" class="detail cd" hidden>
+<a class="kansho" href="images/brynhildrgasho.webp" target="_blank" rel="noopener"><img src="images/brynhildrgasho.webp" alt="ブリュンヒルド［賀正］のキャラ鑑賞画面" width="840" height="1172" loading="lazy" decoding="async"></a>
+<div class="summary"><h2>ブリュンヒルド［賀正］</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">弓兵</span><span class="chip tg">#弓兵リーダー</span><span class="chip tg">#援護アタッカー</span><span class="chip tg">#闘志の鼓動</span></div></div>
+<div class="toc"><button type="button" data-go="skills">スキル</button><button type="button" data-go="core">コア</button><button type="button" data-go="profile">プロフィール</button></div>
+<div class="cd-skills" data-sec="skills">
+<p class="note">数値はスキルレベル最大時のものです。説明は要約しています。</p>
+<section class="card"><p class="sub">チャージスキル・Lv.7</p>
+<h3>梅花の戦舞</h3>
+<p>単体の敵に光属性ダメージを与えます。発動回数に応じて最大2段階まで強化することができます。</p>
+<dl class="stats"><dt>威力</dt><dd>1400</dd><dt>1段階強化時の威力</dt><dd>2800</dd><dt>2段階強化時の威力</dt><dd>4200</dd></dl>
+<ul>
+<li>強化状態ではない場合に発動すると1段階強化状態となり、自身の次回チャージスキルが強化されます。</li>
+<li>1段階強化状態で発動すると2段階強化状態となり、自身の次回チャージスキルが更に強化されます。</li>
+<li>2段階強化状態で発動すると強化状態は解除されます。</li>
+<li>強化状態は行軍中と駐屯先ごとに維持され、帰還すると解除されます。</li>
+<li>援軍中は強化状態は変化しません。</li>
+</ul></section>
+<section class="card"><p class="sub">アクティブスキル・Lv.5</p>
+<h3>鶴翼飛箭</h3>
+<p>範囲（円形）内の敵に光属性ダメージを与え、更に自身の与ダメージを一定時間アップします。</p>
+<dl class="stats"><dt>増幅Lv.1の威力</dt><dd>2000</dd><dt>増幅Lv.1の与ダメージ（15秒）</dt><dd>+10%</dd><dt>増幅Lv.2の威力</dt><dd>5000</dd><dt>増幅Lv.2の与ダメージ（15秒）</dt><dd>+20%</dd><dt>増幅Lv.3の威力</dt><dd>9000</dd><dt>増幅Lv.3の与ダメージ（15秒）</dt><dd>+30%</dd></dl>
+<ul><li>自分の与ダメージ増加と相手の被ダメージ増加は累積します（累積時上限200%）。</li></ul></section>
+<section class="card"><p class="sub">トリガースキル1・Lv.7</p>
+<h3>雲海の初日</h3>
+<p>弓兵部隊の攻撃力と行軍速度がアップします。</p>
+<dl class="stats"><dt>弓兵攻撃力</dt><dd>+84%</dd><dt>弓兵行軍速度</dt><dd>+28%</dd></dl></section>
+<section class="card"><p class="sub">トリガースキル2・Lv.7</p>
+<h3>一年の計</h3>
+<p>集結部隊に対する攻撃力が常時アップします。攻撃時に22.5%の確率で通常攻撃の攻撃力がアップします。</p>
+<dl class="stats"><dt>対集結部隊攻撃力</dt><dd>+70%</dd><dt>通常攻撃攻撃力</dt><dd>+1050%</dd></dl></section>
+<section class="card"><p class="sub">トリガースキル3・Lv.7</p>
+<h3>瑞鳥のごとく</h3>
+<p>自身をターゲットしている対象と戦闘中ではない場合に攻撃力がアップします。</p>
+<dl class="stats"><dt>攻撃力</dt><dd>+140%</dd></dl>
+<ul><li>自身をターゲットしている対象が行軍中で自身と戦闘中ではない場合や、戦闘中でも敵が他の対象をターゲットしている場合は効果が発揮されます。</li></ul></section>
+</div>
+<section class="card" data-sec="core"><p class="sub">コアアビリティ（合計スキルレベル5/33の画面で確認）</p>
+<div style="overflow-x:auto"><table class="core">
+<thead><tr><th>段階</th><th>弓兵攻撃力</th><th>ブリュンヒルド［賀正］のカケラ獲得量</th><th>エンバースパワー</th></tr></thead>
+<tbody>
+<tr><td>Ⅰ</td><td>+10.0%</td><td>+10.0%</td><td>+10,000</td></tr>
+<tr><td>Ⅱ</td><td>+10.0%</td><td>+10.0%</td><td>+12,500</td></tr>
+<tr><td>Ⅲ</td><td>+10.0%</td><td>+10.0%</td><td>+12,500</td></tr>
+<tr><td>Ⅳ</td><td>+20.0%</td><td>+20.0%</td><td>+25,000</td></tr>
+<tr><td>Ⅴ</td><td>+20.0%</td><td>+20.0%</td><td>+25,000</td></tr>
+<tr><td>Ⅵ</td><td>+20.0%</td><td>+30.0%</td><td>+25,000</td></tr>
+</tbody>
+<tfoot><tr><td>合計（Ⅰ〜Ⅵ）</td><td>+90.0%</td><td>+100.0%</td><td>+110,000</td></tr></tfoot>
+</table></div></section>
+<section class="card prof-card" data-sec="profile"><p class="sub">プロフィール（ゲーム内の文章をそのまま載せています）</p>
+<h3>『新しき歳、瑞鳥の衣をまとい』</h3>
+<p>氷壁の世界イルドリム出身の戦士。<br>新年を祝うため、赤い晴れ着に身を包む。<br>その柄に描かれた鶴の翼に<br>同胞たちの未来を重ねているようだ。</p>
+<dl class="stats prof"><dt>本名</dt><dd>ブリュンヒルド</dd><dt>出身世界</dt><dd>氷壁の世界イルドリム</dd><dt>CV</dt><dd>金元寿子</dd><dt>イラスト</dt><dd>gumi Taiwan（原画 London犬）</dd><dt>身長</dt><dd>175cm</dd><dt>誕生日</dt><dd>10月6日</dd><dt>好きな物</dt><dd>自己鍛錬、子どもの笑顔</dd><dt>嫌いな物</dt><dd>身勝手な人、自分の無力さ</dd><dt>目的</dt><dd>よき年が始まることを願う</dd></dl>
+<h3>元世界での動向</h3>
+<p>人間たちが新しい年の訪れを祝う間も、ヴァルキリーは前線に送られ、祝祭の輪に加わることは許されなかった。<br>まして戦うための身に祝いの衣装など不要とされ、ブリュンヒルドも戦装束以外のものを纏ったことは一度もない。</p>
+<p>それでも、彼女は人間たちの宴の灯りを見るたびに、今年こそは同胞たちに平穏と幸せを……と願わずにはいられなかった。</p>
+<h3>エンバース調査報告</h3>
+<ul><li>帯締めの結び方を忘れないよう、鍛錬の合間に紐を結ぶ練習をしているらしい。</li><li>おみくじで「待ち人来る」を引き、待ち人とは誰なのか、真剣に考え込んでいるらしい。</li><li>近ごろは、エイルやカーラにはどんな柄の晴れ着が似合うだろうかと想像を巡らせているようだ。</li></ul></section>
+</section>
+
 <section id="brynhildr" class="detail cd" hidden>
 <a class="kansho" href="images/brynhildr.webp" target="_blank" rel="noopener"><img src="images/brynhildr.webp" alt="ブリュンヒルドのキャラ鑑賞画面" width="840" height="815" loading="lazy" decoding="async"></a>
 <div class="summary"><h2>ブリュンヒルド</h2><div class="chips"><span class="chip el" data-e="光">光属性</span><span class="chip">騎兵</span><span class="chip tg">#騎兵リーダー</span><span class="chip tg">#弓兵ブレイカー</span><span class="chip tg">#範囲攻撃</span></div></div>
@@ -3978,6 +4038,6 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 </section>
 `);
 
-const D="白幽姫［夜宴］S闇h,ノート［聖夜］I水y,リアム［夜魔］A土y,朱天残夜S火y,ヴァニラC土h,叢雲昏葉S風y,ロウA雷k,ティーダC雷h,ニュクスP水h,アイテールP火h,エレボスP光k,ケイオスP闇k,ジュードA風h,サクヤA雷h,サクヤ［爽涼］A水h,リアムA雷y,シーピーA闇y,アリア＝ディスT雷h,キエル＝ガンT闇y,コン＝ドウィンT土y,グウィン＝リンT光k,エリ＝アノンT風y,ノア＝レスT雷t,吉備紫津乃S火k,鵤美鈴S雷y,葉早雲S風y,朱天暁S火h,星吠えのヴァルトG土y,月歌いのチモシーG風h,爪撫でのニャマG雷h,鋼砕きのサバナG水h,シグルドリーヴァI光t,シグルドリーヴァ［葬姫］I光k,エルフリーデI闇h,エーリカI風k,ブリュンヒルドI光k,カーラI火k,エイルI水h,ダリューシュZ闇y,アイーシャZ闇h,シーリーンZ土k,カリームZ水k,メリケZ土k,ウルファZ風k,マエル＝イッドT土t,イヴァールI土k,アレクシアA風y,ノートI水h,銀光のライガG水k,白幽姫S風h,大角のビランディG土y,レインC火h,フィーナC光y,魔人フィーナC闇y,ジタンC風k,ビビC水y,ヘーメラーP光t,ヘラ＝ネアT闇h,紫津乃［炎天］S火y,ウルファ［遊泳］Z雷k,闇酔いのエプレG土h,エプレ［情夏］G土k,小夜守のシャオレイG水y,2BC火h,フィオC風y,アレフZ闇k,ガイアP土h,ステラA火t,ジニーC風h,カイネC土k,ニュクス［蒼炎］P水k,ゲラルデスカP光h,ライラZ雷y,ライトニングC雷k,ユウナC光y,ギュスターヴC火k,ウラノスP水y";
-const P={"白幽姫［夜宴］":"hakuyuuyaen","ノート［聖夜］":"note","リアム［夜魔］":"liamyama","朱天残夜":"zanya","ヴァニラ":"vanille","叢雲昏葉":"kurehaw","ロウ":"rou","ティーダ":"tidus","フィオ":"fio","小夜守のシャオレイ":"xiaolei","紫津乃［炎天］":"shizunoflame","カリーム":"karim","シーリーン":"shirin","アイーシャ":"aisha","エイル":"eir","カーラ":"kara","爪撫でのニャマ":"nyama","月歌いのチモシー":"timothy","朱天暁":"akatsuki","葉早雲":"soun","鵤美鈴":"misuzu","グウィン＝リン":"gwynlin","コン＝ドウィン":"condwin","キエル＝ガン":"kielgan","エレボス":"erebos","ウラノス":"uranos","ビビ":"bibi","大角のビランディ":"birandi","ノート":"nott","フィーナ":"fina","ライラ":"laila","星吠えのヴァルト":"valt","ギュスターヴ":"gustave","ゲラルデスカ":"geraldesca","ユウナ":"yuna","マエル＝イッド":"mael","リアム":"liam","メリケ":"merike","ノア＝レス":"noah","シーピー":"seapi","ケイオス":"chaos","シグルドリーヴァ":"sigurdrifa","ライトニング":"lightning","シグルドリーヴァ［葬姫］":"sigurdrifasosou","エプレ［情夏］":"epuresummer","魔人フィーナ":"majinfina","エーリカ":"erika","エルフリーデ":"elfriede","ウルファ":"urfa","ブリュンヒルド":"brynhildr","アレクシア":"alexia","ニュクス":"nyx","アリア＝ディス":"aria","吉備紫津乃":"shizuno","ジュード":"jude","ダリューシュ":"dariush","アイテール":"aether","鋼砕きのサバナ":"savana","サクヤ":"sakuya","サクヤ［爽涼］":"sakuyasummer","イヴァール":"ivar","エリ＝アノン":"eli","銀光のライガ":"raiga","白幽姫":"hakuyuki","レイン":"rain","ジタン":"zidane","ヘーメラー":"hemera","ヘラ＝ネア":"heranea","ウルファ［遊泳］":"urfaswim","闇酔いのエプレ":"epure","2B":"nier2b","カイネ":"kaine","ニュクス［蒼炎］":"nyxblue","アレフ":"alef","ガイア":"gaia","ジニー":"jinny","ステラ":"stella"};
-const FACEF={sigurdrifasosou:"sigurdrifa-sosou"},FACE=new Set(["bibi","birandi","fina","geraldesca","gustave","laila","mael","nott","sakuyasummer","uranos","valt","yuna","chaos","elfriede","epuresummer","erika","lightning","liam","majinfina","merike","noah","seapi","sigurdrifasosou","sigurdrifa","stella","hakuyuuyaen","note","liamyama","zanya","vanille","kurehaw","rou","tidus","fio","xiaolei","shizunoflame","karim","shirin","aisha","eir","kara","nyama","timothy","timothy","akatsuki","soun","misuzu","gwynlin","condwin","kielgan","erebos","urfa","hakuyuki","raiga","eli","ivar","sakuya","savana","aether","dariush","jude","shizuno","aria","nyx","alexia","brynhildr","jinny","gaia","alef","nyxblue","kaine","nier2b","epure","urfaswim","heranea","hemera","zidane","rain"]);
+const D="ブリュンヒルド［賀正］I光y,白幽姫［夜宴］S闇h,ノート［聖夜］I水y,リアム［夜魔］A土y,朱天残夜S火y,ヴァニラC土h,叢雲昏葉S風y,ロウA雷k,ティーダC雷h,ニュクスP水h,アイテールP火h,エレボスP光k,ケイオスP闇k,ジュードA風h,サクヤA雷h,サクヤ［爽涼］A水h,リアムA雷y,シーピーA闇y,アリア＝ディスT雷h,キエル＝ガンT闇y,コン＝ドウィンT土y,グウィン＝リンT光k,エリ＝アノンT風y,ノア＝レスT雷t,吉備紫津乃S火k,鵤美鈴S雷y,葉早雲S風y,朱天暁S火h,星吠えのヴァルトG土y,月歌いのチモシーG風h,爪撫でのニャマG雷h,鋼砕きのサバナG水h,シグルドリーヴァI光t,シグルドリーヴァ［葬姫］I光k,エルフリーデI闇h,エーリカI風k,ブリュンヒルドI光k,カーラI火k,エイルI水h,ダリューシュZ闇y,アイーシャZ闇h,シーリーンZ土k,カリームZ水k,メリケZ土k,ウルファZ風k,マエル＝イッドT土t,イヴァールI土k,アレクシアA風y,ノートI水h,銀光のライガG水k,白幽姫S風h,大角のビランディG土y,レインC火h,フィーナC光y,魔人フィーナC闇y,ジタンC風k,ビビC水y,ヘーメラーP光t,ヘラ＝ネアT闇h,紫津乃［炎天］S火y,ウルファ［遊泳］Z雷k,闇酔いのエプレG土h,エプレ［情夏］G土k,小夜守のシャオレイG水y,2BC火h,フィオC風y,アレフZ闇k,ガイアP土h,ステラA火t,ジニーC風h,カイネC土k,ニュクス［蒼炎］P水k,ゲラルデスカP光h,ライラZ雷y,ライトニングC雷k,ユウナC光y,ギュスターヴC火k,ウラノスP水y";
+const P={"ブリュンヒルド［賀正］":"brynhildrgasho","白幽姫［夜宴］":"hakuyuuyaen","ノート［聖夜］":"note","リアム［夜魔］":"liamyama","朱天残夜":"zanya","ヴァニラ":"vanille","叢雲昏葉":"kurehaw","ロウ":"rou","ティーダ":"tidus","フィオ":"fio","小夜守のシャオレイ":"xiaolei","紫津乃［炎天］":"shizunoflame","カリーム":"karim","シーリーン":"shirin","アイーシャ":"aisha","エイル":"eir","カーラ":"kara","爪撫でのニャマ":"nyama","月歌いのチモシー":"timothy","朱天暁":"akatsuki","葉早雲":"soun","鵤美鈴":"misuzu","グウィン＝リン":"gwynlin","コン＝ドウィン":"condwin","キエル＝ガン":"kielgan","エレボス":"erebos","ウラノス":"uranos","ビビ":"bibi","大角のビランディ":"birandi","ノート":"nott","フィーナ":"fina","ライラ":"laila","星吠えのヴァルト":"valt","ギュスターヴ":"gustave","ゲラルデスカ":"geraldesca","ユウナ":"yuna","マエル＝イッド":"mael","リアム":"liam","メリケ":"merike","ノア＝レス":"noah","シーピー":"seapi","ケイオス":"chaos","シグルドリーヴァ":"sigurdrifa","ライトニング":"lightning","シグルドリーヴァ［葬姫］":"sigurdrifasosou","エプレ［情夏］":"epuresummer","魔人フィーナ":"majinfina","エーリカ":"erika","エルフリーデ":"elfriede","ウルファ":"urfa","ブリュンヒルド":"brynhildr","アレクシア":"alexia","ニュクス":"nyx","アリア＝ディス":"aria","吉備紫津乃":"shizuno","ジュード":"jude","ダリューシュ":"dariush","アイテール":"aether","鋼砕きのサバナ":"savana","サクヤ":"sakuya","サクヤ［爽涼］":"sakuyasummer","イヴァール":"ivar","エリ＝アノン":"eli","銀光のライガ":"raiga","白幽姫":"hakuyuki","レイン":"rain","ジタン":"zidane","ヘーメラー":"hemera","ヘラ＝ネア":"heranea","ウルファ［遊泳］":"urfaswim","闇酔いのエプレ":"epure","2B":"nier2b","カイネ":"kaine","ニュクス［蒼炎］":"nyxblue","アレフ":"alef","ガイア":"gaia","ジニー":"jinny","ステラ":"stella"};
+const FACEF={sigurdrifasosou:"sigurdrifa-sosou"},FACE=new Set(["brynhildrgasho","bibi","birandi","fina","geraldesca","gustave","laila","mael","nott","sakuyasummer","uranos","valt","yuna","chaos","elfriede","epuresummer","erika","lightning","liam","majinfina","merike","noah","seapi","sigurdrifasosou","sigurdrifa","stella","hakuyuuyaen","note","liamyama","zanya","vanille","kurehaw","rou","tidus","fio","xiaolei","shizunoflame","karim","shirin","aisha","eir","kara","nyama","timothy","timothy","akatsuki","soun","misuzu","gwynlin","condwin","kielgan","erebos","urfa","hakuyuki","raiga","eli","ivar","sakuya","savana","aether","dariush","jude","shizuno","aria","nyx","alexia","brynhildr","jinny","gaia","alef","nyxblue","kaine","nier2b","epure","urfaswim","heranea","hemera","zidane","rain"]);
