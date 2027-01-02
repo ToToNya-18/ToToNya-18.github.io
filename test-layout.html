@@ -27,7 +27,7 @@ body{margin:0;background:#f6f3ec;color:#333;font-family:-apple-system,"Hiragino 
 .note{font-size:12px;color:#8a7a55;margin:0 0 10px;line-height:1.6}
 dl.stats{max-width:none;margin:10px 0;display:grid;grid-template-columns:1fr auto;row-gap:0}
 dl.stats dt,dl.stats dd{margin:0;padding:7px 10px;font-size:14px;border:0}
-dl.stats dt:nth-of-type(odd),dl.stats dd:nth-of-type(odd){background:#f3ecdb}
+dl.stats dt.alt,dl.stats dd.alt{background:#f3ecdb}
 dl.stats dt{border-radius:8px 0 0 8px;overflow-wrap:anywhere}
 dl.stats dd{text-align:right;font-weight:700;border-radius:0 8px 8px 0;padding-left:10px;font-variant-numeric:tabular-nums}
 dl.stats dt.total{grid-column:1/-1;margin-top:16px;padding:0;background:none}
@@ -111,9 +111,9 @@ ul.notes{margin:8px 0;padding-left:20px;line-height:1.7;font-size:14px}
 <section class="card">
 <h3>入手先</h3>
 <dl class="stats">
-<dt>分類</dt><dd>鉱物系</dd>
+<dt class="alt">分類</dt><dd class="alt">鉱物系</dd>
 <dt>レアリティ</dt><dd>★（6段階中1）</dd>
-<dt>ドロップ魔獣</dt><dd style="white-space:pre-line">超獣 Lv.1〜14
+<dt class="alt">ドロップ魔獣</dt><dd class="alt" style="white-space:pre-line">超獣 Lv.1〜14
 機甲 Lv.1〜14
 妖魔 Lv.1〜14
 龍族 Lv.1〜14</dd>
@@ -151,9 +151,10 @@ g.mats.forEach((m,i)=>rows.push(["必要素材"+(i+1),'<a href="memo.html#mat-'+
 rows.push(["エーテル（資源）",g.gold]);
 rows.push(["総合計（GRADE 1〜6）"]);
 rows.push(["合計：粘土","×38"],["合計：レザー","×19"],["合計：エーテル","113,238"]);
-let total=false;
+let total=false,row=0;
 dl.innerHTML=rows.map(r=>{if(r.length<2){total=true;return '<dt class="total"><span>'+r[0]+"</span></dt>"}
-return total?'<dt class="trow">'+r[0]+'</dt><dd class="trow">'+r[1]+"</dd>":"<dt>"+r[0]+"</dt><dd>"+r[1]+"</dd>"}).join("");}
+const alt=(row++%2===0)?' class="alt"':"";
+return total?'<dt class="trow">'+r[0]+'</dt><dd class="trow">'+r[1]+"</dd>":"<dt"+alt+">"+r[0]+"</dt><dd"+alt+">"+r[1]+"</dd>"}).join("");}
 GR.forEach((g,i)=>{const b=document.createElement("button");b.type="button";b.dataset.g=i+1;b.textContent="GRADE "+(i+1);b.onclick=()=>pick(i+1);sel.append(b)});
 pick(6);
 document.getElementById("eqcards").innerHTML=GR.map((x,i)=>'<div class="gradecard"><img src="images/eq-rookie-g'+(i+1)+'.webp" alt="GRADE '+(i+1)+'" width="56" height="56"><div class="body"><b>GRADE '+(i+1)+'</b><div class="row">パワー '+x.p+"</div>"+x.main.map(m=>'<div class="row">'+m[0]+" "+m[1]+"</div>").join("")+'<div class="row mats">'+x.mats.map(m=>'<span><img src="images/mat-'+m[0]+'.webp" alt="'+m[1]+'" width="18" height="18" style="vertical-align:-4px"> ×'+m[2]+"</span>").join("")+'<span><img src="images/eq-mat3.webp" alt="" width="18" height="18" style="vertical-align:-4px"> '+x.gold+"</span></div></div></div>").join("");
