@@ -55,6 +55,9 @@ ul.notes{margin:8px 0;padding-left:20px;line-height:1.7;font-size:14px}
 .eqgrid li a,.eqgrid li div{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:inherit;width:100%;padding:8px 2px;border:1px solid #eee3c8;border-radius:12px;background:#fff}
 .eqgrid .icon{display:block;flex:none;width:64px;height:64px;border-radius:8px;background:url(images/eqm-sprite.webp) no-repeat;background-size:1024px 2752px}
 .eqgrid b{display:block;text-align:center;font-size:.68rem;line-height:1.3;min-height:2.6em;padding:0 2px}
+.pn{display:flex;gap:8px;margin:0 0 14px}
+.pn a,.pn span{flex:1;text-align:center;text-decoration:none;color:#333;font-size:13px;padding:9px 0;border-radius:999px;border:1.5px solid #d8cbae;background:#fffdf7}
+.pn span{color:#b8a888;background:#f3ecdb}
 .backbar{position:fixed;left:0;right:0;bottom:0;background:rgba(246,243,236,.95);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid #d8cbae;z-index:7}
 .backbar a{display:block;max-width:560px;margin:0 auto;text-align:center;text-decoration:none;color:#333;background:#fffdf7;border:1.5px solid #d8cbae;border-radius:999px;padding:11px;font-size:14px}
 .totop{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:48px;height:48px;padding:0;border-radius:50%;border:1.5px solid #d8cbae;background:#fffdf7;color:#333;font-size:20px;box-shadow:0 2px 8px rgba(0,0,0,.12);opacity:0;pointer-events:none;transition:opacity .2s;z-index:8;cursor:pointer}
@@ -121,8 +124,6 @@ ul.notes{margin:8px 0;padding-left:20px;line-height:1.7;font-size:14px}
 <section class="card">
 <h3>入手先</h3>
 <dl class="stats">
-<dt class="alt">分類</dt><dd class="alt">鉱物系</dd>
-<dt>レアリティ</dt><dd>★（6段階中1）</dd>
 <dt class="alt">ドロップ魔獣</dt><dd class="alt" style="white-space:pre-line">超獣 Lv.1〜14
 機甲 Lv.1〜14
 妖魔 Lv.1〜14
@@ -135,6 +136,11 @@ ul.notes{margin:8px 0;padding-left:20px;line-height:1.7;font-size:14px}
 <h3>この素材を使う装備品</h3>
 <ul class="eqgrid" id="mateq"></ul>
 </section>
+
+<nav class="pn" aria-label="素材の前後">
+<span>‹ 前へ</span>
+<a href="memo.html#mat-copper">次へ（銅鉱） ›</a>
+</nav>
 </section>
 </div>
 
