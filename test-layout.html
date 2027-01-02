@@ -32,7 +32,8 @@ dl.stats dt{border-radius:8px 0 0 8px;overflow-wrap:anywhere}
 dl.stats dd{text-align:right;font-weight:700;border-radius:0 8px 8px 0;padding-left:10px;font-variant-numeric:tabular-nums}
 dl.stats dt.total{grid-column:1/-1;margin-top:16px;padding:0;background:none}
 dl.stats dt.total span{display:inline-block;background:#8a7a55;color:#fffdf7;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:700}
-dl.stats dt.trow,dl.stats dd.trow{background:#f3ecdb;font-weight:700}
+dl.stats dt.trow,dl.stats dd.trow{font-weight:700}
+dl.stats dt.trow.alt,dl.stats dd.trow.alt{background:#f3ecdb}
 dl.stats dd.trow{font-size:16px}
 a{color:#8a5a1e}
 .gradecards{display:flex;flex-direction:column;gap:10px}
@@ -154,7 +155,7 @@ rows.push(["合計：粘土","×38"],["合計：レザー","×19"],["合計：�
 let total=false,row=0;
 dl.innerHTML=rows.map(r=>{if(r.length<2){total=true;return '<dt class="total"><span>'+r[0]+"</span></dt>"}
 const alt=(row++%2===0)?' class="alt"':"";
-return total?'<dt class="trow">'+r[0]+'</dt><dd class="trow">'+r[1]+"</dd>":"<dt"+alt+">"+r[0]+"</dt><dd"+alt+">"+r[1]+"</dd>"}).join("");}
+return total?'<dt class="trow'+(alt?' alt':"")+'">'+r[0]+'</dt><dd class="trow'+(alt?' alt':"")+'">'+r[1]+"</dd>":"<dt"+alt+">"+r[0]+"</dt><dd"+alt+">"+r[1]+"</dd>"}).join("");}
 GR.forEach((g,i)=>{const b=document.createElement("button");b.type="button";b.dataset.g=i+1;b.textContent="GRADE "+(i+1);b.onclick=()=>pick(i+1);sel.append(b)});
 pick(6);
 document.getElementById("eqcards").innerHTML=GR.map((x,i)=>'<div class="gradecard"><img src="images/eq-rookie-g'+(i+1)+'.webp" alt="GRADE '+(i+1)+'" width="56" height="56"><div class="body"><b>GRADE '+(i+1)+'</b><div class="row">パワー '+x.p+"</div>"+x.main.map(m=>'<div class="row">'+m[0]+" "+m[1]+"</div>").join("")+'<div class="row mats">'+x.mats.map(m=>'<span><img src="images/mat-'+m[0]+'.webp" alt="'+m[1]+'" width="18" height="18" style="vertical-align:-4px"> ×'+m[2]+"</span>").join("")+'<span><img src="images/eq-mat3.webp" alt="" width="18" height="18" style="vertical-align:-4px"> '+x.gold+"</span></div></div></div>").join("");
