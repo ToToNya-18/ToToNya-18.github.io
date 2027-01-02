@@ -16,7 +16,7 @@ body{margin:0;background:#f6f3ec;color:#333;font-family:-apple-system,"Hiragino 
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid #d8cbae;background:#fff;color:#333}
 .chip.el{font-weight:700;color:#fffdf7;border-color:transparent;background:#8a7a55}
-.desc{margin:12px 0 0;font-size:14px;line-height:1.8}
+.desc{margin:14px 0 0;padding:12px 14px;background:#fffaf0;border:1px solid #eee3c8;border-radius:12px;font-size:17px;line-height:1.9;font-weight:600}
 .toc{display:flex;gap:8px;margin:0 0 14px;position:sticky;top:0;background:#f6f3ec;padding:10px 0 8px;z-index:5}
 .toc button{flex:1;text-align:center;color:#333;font-size:13px;padding:9px 0;border-radius:999px;border:1.5px solid #d8cbae;background:#fffdf7;font:inherit;cursor:pointer}
 .toc button[aria-pressed="true"]{background:#8a7a55;color:#fffdf7;font-weight:700}
@@ -35,6 +35,13 @@ dl.stats dt.total span{display:inline-block;background:#8a7a55;color:#fffdf7;bor
 dl.stats dt.trow,dl.stats dd.trow{font-weight:700}
 dl.stats dt.trow.alt,dl.stats dd.trow.alt{background:#f3ecdb}
 dl.stats dd.trow{font-size:16px}
+.km{display:inline-block;text-align:right;line-height:1.25}
+.km b{display:block;font-size:17px}
+.km span{display:block;font-size:11px;color:#8a7a55;font-weight:400}
+.qty{display:flex;align-items:center;gap:8px;margin:14px 0 4px}
+.qty button{width:40px;height:40px;border-radius:999px;border:1.5px solid #d8cbae;background:#fffdf7;color:#333;font-size:18px;cursor:pointer}
+.qty input{width:72px;height:40px;text-align:center;border:1.5px solid #d8cbae;border-radius:999px;background:#fff;color:#333;font:inherit;font-weight:700}
+.qty label{font-size:14px;font-weight:700}
 a{color:#8a5a1e}
 .gradecards{display:flex;flex-direction:column;gap:10px}
 .gradecard{display:flex;flex-direction:row;align-items:center;gap:12px;padding:10px 12px;background:#fff;border:1px solid #eee3c8;border-radius:12px}
@@ -79,6 +86,8 @@ ul.notes{margin:8px 0;padding-left:20px;line-height:1.7;font-size:14px}
 <p class="sub" id="eqsub">GRADE 6</p>
 <h3>装備効果・必要素材</h3>
 <dl class="stats" id="eqdl"></dl>
+<div class="qty"><label for="qty">製作個数</label><button type="button" id="qtyminus" aria-label="個数を減らす">−</button><input id="qty" type="number" min="1" max="999" value="2" inputmode="numeric"><button type="button" id="qtyplus" aria-label="個数を増やす">＋</button><span>個作る場合</span></div>
+<dl class="stats" id="eqmulti"></dl>
 <p class="note">「合計」は、GRADE 1〜6のレシピをすべて順に製作した場合の合計です。</p>
 </section>
 
@@ -141,23 +150,37 @@ const GR=[
 {p:"6,000",main:[["対魔獣攻撃力","+16.0%"],["対魔獣獲得経験値","+3.0%"],["対宝庫攻撃力","+9.0%"]],mats:[["clay","粘土",8],["leather","レザー",4]],gold:"24,706",sub:2},
 {p:"6,750",main:[["対魔獣攻撃力","+18.0%"],["対魔獣獲得経験値","+3.3%"],["対宝庫攻撃力","+10.1%"]],mats:[["clay","粘土",12],["leather","レザー",6]],gold:"30,883",sub:2}];
 const sel=document.getElementById("eqsel"),dl=document.getElementById("eqdl"),big=document.getElementById("eqbig");
-function pick(n){const g=GR[n-1];
+function km(v){const n=Number(String(v).replace(/,/g,""));
+if(n>=1000000)return '<span class="km"><b>'+(n/1000000).toFixed(1).replace(/\.0$/,"")+'M</b><span>'+n.toLocaleString("en-US")+"</span></span>";
+if(n>=1000)return '<span class="km"><b>'+(n/1000).toFixed(1).replace(/\.0$/,"")+'K</b><span>'+n.toLocaleString("en-US")+"</span></span>";
+return n.toLocaleString("en-US")}
+let curGrade=6;
+function multi(){const q=Math.max(1,Math.min(999,parseInt(document.getElementById("qty").value,10)||1));
+const rows=[["複数個製作の合計（"+q+"個）"],["合計：粘土",km(38*q)],["合計：レザー",km(19*q)],["合計：エーテル",km(113238*q)]];
+let row=0;
+document.getElementById("eqmulti").innerHTML=rows.map(r=>{if(r.length<2)return '<dt class="total"><span>'+r[0]+"</span></dt>";
+const alt=(row++%2===1)?' alt':"";
+return '<dt class="trow'+alt+'">'+r[0]+'</dt><dd class="trow'+alt+'">'+r[1]+"</dd>"}).join("")}
+function pick(n){curGrade=n;const g=GR[n-1];
 sel.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.g===n));
 big.src="images/eq-rookie-g"+n+".webp";big.alt="ルーキーダガー GRADE "+n;
 document.getElementById("eqsub").textContent="GRADE "+n;
 const rows=[["GRADE",String(n)],["装備パワー",g.p]];
 g.main.forEach(m=>rows.push([m[0]+"（メイン）",m[1]]));
 rows.push(["サブアビリティ",g.sub+"枠"]);
-g.mats.forEach((m,i)=>rows.push(["必要素材"+(i+1),'<a href="memo.html#mat-'+m[0]+'">'+m[1]+"</a> ×"+m[2]]));
-rows.push(["エーテル（資源）",g.gold]);
+g.mats.forEach((m,i)=>rows.push(["必要素材"+(i+1),'<a href="memo.html#mat-'+m[0]+'">'+m[1]+"</a> ×"+km(m[2])]));
+rows.push(["エーテル（資源）",km(g.gold)]);
 rows.push(["総合計（GRADE 1〜6）"]);
-rows.push(["合計：粘土","×38"],["合計：レザー","×19"],["合計：エーテル","113,238"]);
+rows.push(["合計：粘土","×"+km(38)],["合計：レザー","×"+km(19)],["合計：エーテル",km(113238)]);
 let total=false,row=0;
 dl.innerHTML=rows.map(r=>{if(r.length<2){total=true;return '<dt class="total"><span>'+r[0]+"</span></dt>"}
 const alt=(row++%2===0)?' class="alt"':"";
 return total?'<dt class="trow'+(alt?"":' alt')+'">'+r[0]+'</dt><dd class="trow'+(alt?"":' alt')+'">'+r[1]+"</dd>":"<dt"+alt+">"+r[0]+"</dt><dd"+alt+">"+r[1]+"</dd>"}).join("");}
 GR.forEach((g,i)=>{const b=document.createElement("button");b.type="button";b.dataset.g=i+1;b.textContent="GRADE "+(i+1);b.onclick=()=>pick(i+1);sel.append(b)});
-pick(6);
+pick(6);multi();
+document.getElementById("qty").addEventListener("input",multi);
+document.getElementById("qtyminus").onclick=()=>{const e=document.getElementById("qty");e.value=Math.max(1,(parseInt(e.value,10)||1)-1);multi()};
+document.getElementById("qtyplus").onclick=()=>{const e=document.getElementById("qty");e.value=Math.min(999,(parseInt(e.value,10)||1)+1);multi()};
 document.getElementById("eqcards").innerHTML=GR.map((x,i)=>'<div class="gradecard"><img src="images/eq-rookie-g'+(i+1)+'.webp" alt="GRADE '+(i+1)+'" width="56" height="56"><div class="body"><b>GRADE '+(i+1)+'</b><div class="row">パワー '+x.p+"</div>"+x.main.map(m=>'<div class="row">'+m[0]+" "+m[1]+"</div>").join("")+'<div class="row mats">'+x.mats.map(m=>'<span><img src="images/mat-'+m[0]+'.webp" alt="'+m[1]+'" width="18" height="18" style="vertical-align:-4px"> ×'+m[2]+"</span>").join("")+'<span><img src="images/eq-mat3.webp" alt="" width="18" height="18" style="vertical-align:-4px"> '+x.gold+"</span></div></div></div>").join("");
 const EQ=[["エンバース|クロー","equip-claw",9],["コモン|ベスト",null,10],["ルーキー|ダガー","equip-rookie",11],["ルーキー|ヘルメット",null,12],["ルーキー|アー‥",null,13],["ルーキー|グリ‥",null,14],["ルーキー|ブレ‥",null,15],["ミディアム|ヘ‥",null,16],["ミディアム|マ‥",null,17],["レンジャー|ア‥",null,18],["レンジャー|ブ‥",null,19],["オウルズ|ウィ‥",null,20]];
 document.getElementById("mateq").innerHTML=EQ.map(e=>{
