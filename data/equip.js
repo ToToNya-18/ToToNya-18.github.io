@@ -11,6 +11,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <section id="equip-claw" class="detail" hidden>
 <p><a href="#equip">← 装備一覧に戻る</a></p>
 <div class="eqhead" style="display:flex;flex-direction:row;align-items:center;gap:16px"><img id="eqbig" src="images/eq-claw-g1.webp" alt="" width="120" height="120" style="display:block;flex:none;border-radius:8px"><div class="eqname" style="min-width:0;flex:1"><h2 style="margin:0 0 4px">エンバースクロー</h2><p class="sub" style="margin:0">装備部位：武器　／　unique</p></div></div>
+<p class="eqdesc" style="margin:10px 0 0;padding:10px 12px;background:var(--card,#fffdf7);border:1px solid var(--line,#d8cbae);border-radius:8px;font-size:14px;line-height:1.8">艦上の鍛冶性能確認のために作成される武器。あくまで機能試験の副産物のため実用性は控えめ。『アニマ・アルカからの贈り物』とも呼ばれる記念品。</p>
 <div id="eqsel" role="group" aria-label="GRADE選択" style="display:flex;flex-wrap:wrap;gap:6px;margin:12px 0"></div>
 <dl class="stats" id="eqdl"></dl>
 <p class="sub">下部の「合計」は、GRADE 1〜6のレシピをすべて順に製作した場合の合計です。</p>
@@ -81,6 +82,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <section id="equip-grudge" class="detail" hidden data-eq="grudge">
 <p><a href="#equip">← 装備一覧に戻る</a></p>
 <div class="eqhead" style="display:flex;flex-direction:row;align-items:center;gap:16px"><img class="eqbig" src="images/eq-grudge-g1.webp" alt="" width="120" height="120" style="display:block;flex:none;border-radius:8px"><div class="eqname" style="min-width:0;flex:1"><h2 style="margin:0 0 4px">グラッジホールダー</h2><p class="sub" style="margin:0">装備部位：武器</p></div></div>
+<p class="eqdesc" style="margin:10px 0 0;padding:10px 12px;background:var(--card,#fffdf7);border:1px solid var(--line,#d8cbae);border-radius:8px;font-size:14px;line-height:1.8">青く冷たい恨みがこもったフック状の武器。憎しみにあてられて自然と握る手に力が入る。抑えられた恨みは長く静かに残り続ける。</p>
 <div class="eqsel" role="group" aria-label="GRADE選択" style="display:flex;flex-wrap:wrap;gap:6px;margin:12px 0"></div>
 <dl class="stats eqdl"></dl>
 <p class="sub">下部の「合計」は、GRADE 1〜6のレシピをすべて順に製作した場合の合計です。</p>
@@ -95,6 +97,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <section id="equip-oboro" class="detail" hidden data-eq="oboro">
 <p><a href="#equip">← 装備一覧に戻る</a></p>
 <div class="eqhead" style="display:flex;flex-direction:row;align-items:center;gap:16px"><img class="eqbig" src="images/eq-oboro-g1.webp" alt="" width="120" height="120" style="display:block;flex:none;border-radius:8px"><div class="eqname" style="min-width:0;flex:1"><h2 style="margin:0 0 4px">朧の短弓</h2><p class="sub" style="margin:0">装備部位：武器</p></div></div>
+<p class="eqdesc" style="margin:10px 0 0;padding:10px 12px;background:var(--card,#fffdf7);border:1px solid var(--line,#d8cbae);border-radius:8px;font-size:14px;line-height:1.8">狢族に代々伝わる短弓を模した弓。昏葉のような神出鬼没の攻撃が可能になるらしい。……だが、謎の副作用で影が薄くなるという報告も。</p>
 <div class="eqsel" role="group" aria-label="GRADE選択" style="display:flex;flex-wrap:wrap;gap:6px;margin:12px 0"></div>
 <dl class="stats eqdl"></dl>
 <p class="sub">下部の「合計」は、GRADE 1〜6のレシピをすべて順に製作した場合の合計です。</p>
@@ -109,6 +112,7 @@ document.currentScript.insertAdjacentHTML("beforebegin",String.raw`
 <section id="equip-rookie" class="detail" hidden data-eq="rookie">
 <p><a href="#equip">← 装備一覧に戻る</a></p>
 <div class="eqhead" style="display:flex;flex-direction:row;align-items:center;gap:16px"><img class="eqbig" src="images/eq-rookie-g1.webp" alt="" width="120" height="120" style="display:block;flex:none;border-radius:8px"><div class="eqname" style="min-width:0;flex:1"><h2 style="margin:0 0 4px">ルーキーダガー</h2><p class="sub" style="margin:0">装備部位：武器</p></div></div>
+<p class="eqdesc" style="margin:10px 0 0;padding:10px 12px;background:var(--card,#fffdf7);border:1px solid var(--line,#d8cbae);border-radius:8px;font-size:14px;line-height:1.8">基本素材を用いて作られた短剣。安価な割に切れ味も良く初心者人気が高い。軽い戦闘においても十分な威力を持つ。</p>
 <div class="eqsel" role="group" aria-label="GRADE選択" style="display:flex;flex-wrap:wrap;gap:6px;margin:12px 0"></div>
 <dl class="stats eqdl"></dl>
 <p class="sub">下部の「合計」は、GRADE 1〜6のレシピをすべて順に製作した場合の合計です。</p>
